@@ -108,8 +108,8 @@ function pickRandomPerk() {
             document.getElementById("p" + i).style.opacity = "";
             document.getElementById("pi" + i).classList.remove("perk_unknown");
             if (!perk) {   // case au choix du streamer (build demandé incomplet)
-                document.getElementById("pn" + i).innerHTML = anyText("any-name", isRu() ? "На твой выбор" : "Your choice");
-                document.getElementById("pc" + i).innerHTML = anyText("any-perk", isRu() ? "Любой перк" : "Any perk");
+                document.getElementById("pn" + i).innerHTML = anyText("any-name", isRu() ? "Любой перк" : "Any perk");
+                document.getElementById("pc" + i).innerHTML = anyText("any-perk", isRu() ? "на выбор стримера" : "streamer's choice");
                 document.getElementById("pi" + i).style.backgroundImage = "none";
                 document.getElementById("pi" + i).classList.add("perk_unknown");
                 document.getElementById("pn" + i).classList.add('transparent');
@@ -350,8 +350,8 @@ function pickRandomAddons() {
             document.getElementById("a" + i).className = "addon transparent rarity-unknown";
             document.getElementById("ai" + i).style.backgroundImage = "none";
             document.getElementById("ai" + i).classList.add("addon_unknown");
-            document.getElementById("an" + i).innerHTML = anyText("any-name", isRu() ? "На твой выбор" : "Your choice");
-            document.getElementById("ao" + i).innerHTML = anyText("any-addon", isRu() ? "Любой аддон" : "Any add-on");
+            document.getElementById("an" + i).innerHTML = anyText("any-name", isRu() ? "Любой аддон" : "Any add-on");
+            document.getElementById("ao" + i).innerHTML = anyText("any-addon", isRu() ? "на выбор стримера" : "streamer's choice");
             continue;
         }
         if (Array.isArray(a)) a = { name: a[0], rarity: a[1], icon: a[2] };

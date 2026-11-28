@@ -1,0 +1,9930 @@
+{
+"_info": "dbdbuilds.com community builds, patch 10.1.0, ordered by popularity (rank = global popularity position). Regenerate each patch.",
+"patch": "10.1.0",
+"killers": {
+"The Ghost Face": [
+{
+"rank": 0,
+"category": "advanced",
+"likes": 11,
+"perks": [
+"Play with Your Food",
+"Friends 'til the End",
+"Nemesis",
+"Surge"
+],
+"addons": [
+"Cheap Cologne",
+"\"Philly\""
+],
+"tags": [
+"obsession",
+"snowball",
+"chase",
+"slowdown",
+"tracking",
+"ambush",
+"exposed"
+]
+},
+{
+"rank": 114,
+"category": "",
+"likes": 1,
+"perks": [
+"Discordance",
+"Surge",
+"Coup de Grâce",
+"Whispers"
+],
+"addons": [
+"Driver's License",
+"Drop-Leg Knife Sheath"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"snowball"
+]
+},
+{
+"rank": 121,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Discordance",
+"Thrilling Tremors",
+"Furtive Chase",
+"Mad Grit"
+],
+"addons": [
+"Headline Cut-Outs",
+"Walleye's Matchbook"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"ambush",
+"basement",
+"anti_rescue",
+"obsession"
+]
+},
+{
+"rank": 129,
+"category": "",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Friends 'til the End",
+"Play with Your Food",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Drop-Leg Knife Sheath",
+"Driver's License"
+],
+"tags": [
+"slowdown",
+"obsession",
+"chase",
+"snowball",
+"scourge",
+"exposed"
+]
+},
+{
+"rank": 138,
+"category": "fun",
+"likes": 2,
+"perks": [
+"Friends 'til the End",
+"Furtive Chase",
+"I'm All Ears",
+"Play with Your Food"
+],
+"addons": [
+"\"Philly\"",
+"Drop-Leg Knife Sheath"
+],
+"tags": [
+"chase",
+"obsession",
+"tracking",
+"ambush",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 148,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Agitation",
+"Iron Grasp",
+"Mad Grit",
+"Starstruck"
+],
+"addons": [
+"\"Ghost Face Caught on Tape\"",
+"Outdoor Security Camera"
+],
+"tags": [
+"basement",
+"anti_rescue",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 155,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Surge",
+"Scourge Hook: Pain Resonance",
+"Nemesis",
+"Play with Your Food"
+],
+"addons": [
+"Drop-Leg Knife Sheath",
+"Driver's License"
+],
+"tags": [
+"slowdown",
+"obsession",
+"chase",
+"tracking",
+"ambush",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 164,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Rapid Brutality",
+"Surge",
+"Brutal Strength",
+"Coup de Grâce"
+],
+"addons": [
+"Drop-Leg Knife Sheath",
+"Driver's License"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"snowball"
+]
+},
+{
+"rank": 264,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Plaything",
+"Hex: The Third Seal",
+"Hysteria",
+"Trail of Torment"
+],
+"addons": [
+"Drop-Leg Knife Sheath",
+"\"Philly\""
+],
+"tags": [
+"ambush",
+"hex",
+"snowball"
+]
+},
+{
+"rank": 436,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Grim Embrace",
+"Hex: Devour Hope",
+"Hex: Ruin",
+"Surveillance"
+],
+"addons": [
+"\"Ghost Face Caught on Tape\"",
+"Leather Knife Sheath"
+],
+"tags": [
+"slowdown",
+"hex",
+"high_risk",
+"tracking",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 455,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Forced Hesitation",
+"Hex: No One Escapes Death",
+"Infectious Fright",
+"No Way Out"
+],
+"addons": [
+"\"Ghost Face Caught on Tape\"",
+"Marked Map"
+],
+"tags": [
+"endgame",
+"snowball",
+"chase",
+"tracking",
+"hex",
+"slugging",
+"exposed"
+]
+},
+{
+"rank": 504,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Unrelenting",
+"Iron Maiden",
+"Ultimate Weapon"
+],
+"addons": [
+"\"Ghost Face Caught on Tape\"",
+"Drop-Leg Knife Sheath"
+],
+"tags": [
+"chase",
+"tracking",
+"lockers",
+"exposed",
+"obsession"
+]
+}
+],
+"The Slasher": [
+{
+"rank": 1,
+"category": "competitive",
+"likes": 7,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Hex: Undying",
+"Hex: Ruin"
+],
+"addons": [
+"Coroner's Coffee",
+"Deputy's Badge"
+],
+"tags": [
+"slowdown",
+"hex",
+"tracking",
+"scourge",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 24,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Undying",
+"Hex: Thrill of the Hunt",
+"Hex: Ruin"
+],
+"addons": [
+"Sauna Rock",
+"Bloody Magazine"
+],
+"tags": [
+"hex",
+"high_risk",
+"slowdown",
+"tracking",
+"exposed"
+]
+},
+{
+"rank": 25,
+"category": "",
+"likes": 1,
+"perks": [
+"Barbecue & Chilli",
+"Nowhere to Hide",
+"Lethal Pursuer",
+"A Nurse's Calling"
+],
+"addons": [
+"Deputy's Badge",
+"Sauna Rock"
+],
+"tags": [
+"tracking",
+"anti_heal"
+]
+},
+{
+"rank": 33,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Weave Attunement",
+"Franklin's Demise",
+"Silent Shadow",
+"Nowhere to Hide"
+],
+"addons": [
+"Mirror Shards",
+"Deputy's Badge"
+],
+"tags": [
+"tracking",
+"ambush",
+"anti_item"
+]
+},
+{
+"rank": 34,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Scourge Hook: Monstrous Shrine",
+"Scourge Hook: Pain Resonance",
+"Scourge Hook: Gift of Pain"
+],
+"addons": [
+"Deputy's Badge"
+],
+"tags": [
+"slowdown",
+"scourge",
+"hex",
+"anti_heal",
+"basement",
+"high_risk"
+]
+},
+{
+"rank": 89,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Bamboozle",
+"Grim Embrace",
+"Lightborn",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Eye Goop",
+"Mirror Shards"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"scourge",
+"anti_item",
+"obsession"
+]
+},
+{
+"rank": 146,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Eruption",
+"Lay Waste"
+],
+"addons": [
+"Imprinted Aluminum",
+"Sauna Rock"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 163,
+"category": "fun",
+"likes": 2,
+"perks": [
+"Barbecue & Chilli",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock",
+"Agitation"
+],
+"addons": [
+"Orderly's Shoe",
+"Bent Wheel"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge",
+"basement",
+"terror_radius"
+]
+},
+{
+"rank": 172,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Spies from the Shadows",
+"Nowhere to Hide",
+"Infectious Fright",
+"I'm All Ears"
+],
+"addons": [
+"Deputy's Badge",
+"Mirror Shards"
+],
+"tags": [
+"tracking",
+"chase",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 224,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Lightborn",
+"Iron Grasp",
+"Mad Grit"
+],
+"addons": [
+"Dirty Money",
+"Iridescent Boat Motor"
+],
+"tags": [
+"basement",
+"tracking",
+"terror_radius",
+"anti_item",
+"anti_rescue"
+]
+},
+{
+"rank": 296,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Discordance",
+"Corrupt Intervention",
+"No Way Out"
+],
+"addons": [
+"Deputy's Badge",
+"Eye Goop"
+],
+"tags": [
+"tracking",
+"slowdown",
+"endgame"
+]
+}
+],
+"The Judgment": [
+{
+"rank": 2,
+"category": "competitive",
+"likes": 6,
+"perks": [
+"A Nurse's Calling",
+"Nemesis",
+"Gearhead",
+"Celestial Witness"
+],
+"addons": [
+"Prayer Kneeler",
+"Blindfold of the Devoted"
+],
+"tags": [
+"tracking",
+"obsession",
+"anti_heal",
+"ambush"
+]
+},
+{
+"rank": 7,
+"category": "competitive",
+"likes": 3,
+"perks": [
+"A Nurse's Calling",
+"Lethal Pursuer",
+"Celestial Witness",
+"Deerstalker"
+],
+"addons": [
+"Blindfold of the Devoted",
+"Order of Inquisition"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"obsession"
+]
+},
+{
+"rank": 28,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Lethal Pursuer",
+"Gearhead",
+"Celestial Witness",
+"Nemesis"
+],
+"addons": [
+"Prayer Kneeler",
+"Blindfold of the Devoted"
+],
+"tags": [
+"tracking",
+"obsession",
+"ambush"
+]
+},
+{
+"rank": 77,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"A Nurse's Calling",
+"Celestial Witness",
+"Gearhead",
+"I'm All Ears"
+],
+"addons": [
+"Eyes of Gerhardt",
+"Confessor's War Horn"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_heal",
+"obsession"
+]
+},
+{
+"rank": 97,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Nemesis",
+"Thanatophobia",
+"A Nurse's Calling",
+"Celestial Witness"
+],
+"addons": [
+"Heretic's Mark",
+"Blindfold of the Devoted"
+],
+"tags": [
+"tracking",
+"obsession",
+"slowdown",
+"anti_heal",
+"ambush"
+]
+},
+{
+"rank": 147,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Gearhead",
+"I'm All Ears",
+"Zanshin Tactics",
+"Lethal Pursuer"
+],
+"addons": [
+"Blindfold of the Devoted",
+"Aurora's Telereceptor"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop"
+]
+},
+{
+"rank": 180,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Eruption",
+"I'm All Ears",
+"Lethal Pursuer"
+],
+"addons": [
+"Blindfold of the Devoted",
+"Aurora's Telereceptor"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"anti_heal",
+"snowball"
+]
+},
+{
+"rank": 187,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Celestial Witness",
+"Lethal Pursuer",
+"Hex: Ruin",
+"Gearhead"
+],
+"addons": [
+"Aurora's Telereceptor",
+"Order of Inquisition"
+],
+"tags": [
+"tracking",
+"slowdown",
+"hex",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 202,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Overwhelming Presence",
+"Mindbreaker",
+"Gearhead"
+],
+"addons": [
+"Blindfold of the Devoted",
+"Aurora's Telereceptor"
+],
+"tags": [
+"tracking",
+"anti_exhaustion",
+"slowdown",
+"hex",
+"anti_item",
+"high_risk"
+]
+},
+{
+"rank": 214,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Scourge Hook: Floods of Rage",
+"Scourge Hook: Jagged Compass",
+"Scourge Hook: Gift of Pain",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Obsidian Feather",
+"Electric Torch"
+],
+"tags": [
+"scourge",
+"tracking",
+"slowdown",
+"anti_heal",
+"basement"
+]
+},
+{
+"rank": 589,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Gearhead",
+"Unnerving Presence",
+"Distressing",
+"Merciless Storm"
+],
+"addons": [
+"Crown of the Destroyer",
+"Improvised Detonators"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"terror_radius"
+]
+},
+{
+"rank": 749,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: No One Escapes Death",
+"Hex: Undying",
+"Starstruck",
+"Hex: Haunted Ground"
+],
+"addons": [
+"Mirror of the Creators",
+"Aurora's Telereceptor"
+],
+"tags": [
+"hex",
+"exposed",
+"tracking",
+"endgame",
+"anti_rescue",
+"high_risk"
+]
+}
+],
+"The Skull Merchant": [
+{
+"rank": 3,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Lay Waste",
+"Oppression",
+"Dragon's Grip",
+"Overcharge"
+],
+"addons": [
+"Geographical Readout",
+"Iridescent Unpublished Manuscript"
+],
+"tags": [
+"slowdown",
+"tracking",
+"exposed"
+]
+},
+{
+"rank": 135,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Scourge Hook: Gift of Pain",
+"Genetic Limits",
+"Hysteria"
+],
+"addons": [
+"Ultrasonic Speaker",
+"High-Power Floodlight"
+],
+"tags": [
+"slowdown",
+"scourge",
+"anti_heal",
+"ambush",
+"snowball",
+"anti_exhaustion"
+]
+},
+{
+"rank": 211,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Knock Out",
+"Save the Best for Last",
+"Rapid Brutality",
+"Unrelenting"
+],
+"addons": [
+"Iridescent Unpublished Manuscript",
+"Adaptive Lighting"
+],
+"tags": [
+"chase",
+"anti_loop",
+"obsession"
+]
+},
+{
+"rank": 292,
+"category": "",
+"likes": 1,
+"perks": [
+"Hex: Thrill of the Hunt",
+"Hex: Undying",
+"Lightborn",
+"Shadowborn"
+],
+"addons": [],
+"tags": [
+"tracking",
+"hex",
+"chase",
+"anti_item"
+]
+},
+{
+"rank": 702,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Celestial Witness",
+"Save the Best for Last",
+"Hex: Ruin",
+"Dying Light"
+],
+"addons": [
+"Advanced Movement Prediction",
+"Adaptive Lighting"
+],
+"tags": [
+"obsession",
+"slowdown",
+"chase",
+"tracking",
+"hex",
+"high_risk"
+]
+},
+{
+"rank": 923,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Silent Shadow",
+"Unforeseen",
+"Trail of Torment",
+"Tinkerer"
+],
+"addons": [
+"Iridescent Unpublished Manuscript",
+"Adaptive Lighting"
+],
+"tags": [
+"ambush",
+"tracking",
+"terror_radius"
+]
+},
+{
+"rank": 1170,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Bamboozle",
+"Corrupt Intervention",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Advanced Movement Prediction",
+"Vital Targeting Processor"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 1267,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Rancor",
+"Play with Your Food",
+"Save the Best for Last",
+"Game Afoot"
+],
+"addons": [
+"Expired Batteries",
+"Geographical Readout"
+],
+"tags": [
+"obsession",
+"chase",
+"anti_loop",
+"tracking",
+"endgame"
+]
+},
+{
+"rank": 1401,
+"category": "",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Iron Maiden",
+"Ultimate Weapon",
+"Unforeseen"
+],
+"addons": [
+"Iridescent Unpublished Manuscript",
+"Adaptive Lighting"
+],
+"tags": [
+"tracking",
+"lockers",
+"ambush",
+"snowball",
+"terror_radius",
+"slugging",
+"exposed"
+]
+},
+{
+"rank": 1472,
+"category": "",
+"likes": 0,
+"perks": [
+"Oppression",
+"Territorial Imperative",
+"Overwhelming Presence",
+"Machine Learning"
+],
+"addons": [],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"ambush",
+"basement",
+"anti_item",
+"anti_exhaustion"
+]
+}
+],
+"The Legion": [
+{
+"rank": 4,
+"category": "beginner",
+"likes": 10,
+"perks": [
+"A Nurse's Calling",
+"Coulrophobia",
+"Septic Touch",
+"Sloppy Butcher"
+],
+"addons": [
+"Stab Wounds Study",
+"Iridescent Button"
+],
+"tags": [
+"anti_heal",
+"tracking",
+"anti_exhaustion"
+]
+},
+{
+"rank": 35,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Thanatophobia",
+"Spirit Fury",
+"Enduring",
+"Bamboozle"
+],
+"addons": [
+"Julie's Mix Tape",
+"Iridescent Button"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown"
+]
+},
+{
+"rank": 49,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Thanatophobia",
+"Bamboozle",
+"Spirit Fury",
+"Hex: Blood Favour"
+],
+"addons": [
+"Fuming Mix Tape",
+"Iridescent Button"
+],
+"tags": [
+"anti_loop",
+"chase",
+"slowdown",
+"hex"
+]
+},
+{
+"rank": 63,
+"category": "",
+"likes": 0,
+"perks": [
+"Agitation",
+"Forever Entwined",
+"Brutal Strength",
+"Deadlock"
+],
+"addons": [
+"Frank's Mix Tape",
+"Friendship Bracelet"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"snowball",
+"basement",
+"terror_radius",
+"slugging"
+]
+},
+{
+"rank": 98,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Sloppy Butcher",
+"Merciless Storm",
+"Scourge Hook: Pain Resonance",
+"Spies from the Shadows"
+],
+"addons": [
+"Iridescent Button",
+"Fuming Mix Tape"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"scourge"
+]
+},
+{
+"rank": 108,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Alien Instinct",
+"Friends 'til the End",
+"Thanatophobia",
+"Franklin's Demise"
+],
+"addons": [
+"The Legion Pin",
+"Never-Sleep Pills"
+],
+"tags": [
+"tracking",
+"slowdown",
+"ambush",
+"snowball",
+"exposed",
+"anti_item",
+"obsession"
+]
+},
+{
+"rank": 162,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Grim Embrace",
+"Hex: Ruin",
+"Hex: The Third Seal",
+"Hex: Thrill of the Hunt"
+],
+"addons": [
+"Fuming Mix Tape",
+"Stab Wounds Study"
+],
+"tags": [
+"hex",
+"slowdown",
+"ambush",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 289,
+"category": "",
+"likes": 1,
+"perks": [
+"Iron Maiden",
+"Franklin's Demise",
+"Hex: No One Escapes Death",
+"Weave Attunement"
+],
+"addons": [
+"Stolen Sketch Book",
+"BFFs"
+],
+"tags": [
+"tracking",
+"exposed",
+"anti_item",
+"hex",
+"endgame",
+"ambush",
+"lockers"
+]
+},
+{
+"rank": 317,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Blood Warden",
+"Deerstalker",
+"Insidious",
+"Spies from the Shadows"
+],
+"addons": [],
+"tags": [
+"tracking",
+"endgame",
+"ambush",
+"camping"
+]
+},
+{
+"rank": 748,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Forced Penance",
+"Terminus",
+"Thanatophobia",
+"No Quarter"
+],
+"addons": [
+"The Legion Pin",
+"Filthy Blade"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"endgame",
+"anti_rescue"
+]
+}
+],
+"The Spirit": [
+{
+"rank": 5,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Lay Waste",
+"Nowhere to Hide",
+"Eruption",
+"Help Wanted"
+],
+"addons": [
+"Rusty Flute",
+"Muddy Sports Day Cap"
+],
+"tags": [
+"slowdown",
+"tracking",
+"chase",
+"snowball"
+]
+},
+{
+"rank": 8,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Dead Man's Switch",
+"Scourge Hook: Pain Resonance",
+"Barbecue & Chilli",
+"Grim Embrace"
+],
+"addons": [
+"Mother-Daughter Ring",
+"Rusty Flute"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 110,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Stridor",
+"Dead Man's Switch",
+"Save the Best for Last",
+"Celestial Witness"
+],
+"addons": [
+"Yakuyoke Amulet",
+"Katana Tsuba"
+],
+"tags": [
+"tracking",
+"obsession",
+"chase",
+"slowdown"
+]
+},
+{
+"rank": 158,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Deadlock",
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel",
+"Corrupt Intervention"
+],
+"addons": [
+"Rusty Flute",
+"Yakuyoke Amulet"
+],
+"tags": [
+"slowdown",
+"scourge"
+]
+},
+{
+"rank": 283,
+"category": "",
+"likes": 0,
+"perks": [
+"Sloppy Butcher",
+"A Nurse's Calling",
+"Thanatophobia",
+"Unrelenting"
+],
+"addons": [],
+"tags": [
+"tracking",
+"anti_heal",
+"chase",
+"slowdown"
+]
+},
+{
+"rank": 375,
+"category": "",
+"likes": 0,
+"perks": [
+"Rapid Brutality",
+"Agitation",
+"Save the Best for Last",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [],
+"tags": [
+"chase",
+"slowdown",
+"scourge",
+"basement",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 378,
+"category": "",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Hex: Ruin",
+"Merciless Storm",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Kintsugi Teacup",
+"Katana Tsuba"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"scourge",
+"anti_item",
+"high_risk"
+]
+},
+{
+"rank": 447,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Celestial Witness",
+"Save the Best for Last",
+"Rapid Brutality",
+"Ravenous"
+],
+"addons": [
+"Rusty Flute",
+"Muddy Sports Day Cap"
+],
+"tags": [
+"chase",
+"tracking",
+"obsession",
+"exposed"
+]
+},
+{
+"rank": 497,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Spirit Fury",
+"Hubris",
+"Enduring",
+"Hex: Ruin"
+],
+"addons": [
+"Kintsugi Teacup",
+"Uchiwa"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"hex",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 791,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Eruption",
+"Friends 'til the End",
+"Save the Best for Last",
+"No Way Out"
+],
+"addons": [
+"Mother-Daughter Ring",
+"Yakuyoke Amulet"
+],
+"tags": [
+"snowball",
+"obsession",
+"chase",
+"slowdown",
+"tracking",
+"endgame",
+"exposed"
+]
+},
+{
+"rank": 1050,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Nemesis",
+"Furtive Chase",
+"Game Afoot"
+],
+"addons": [
+"Mother-Daughter Ring",
+"Muddy Sports Day Cap"
+],
+"tags": [
+"obsession",
+"chase",
+"ambush",
+"anti_loop",
+"tracking",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 1085,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Turn Back the Clock",
+"Genetic Limits",
+"Stridor"
+],
+"addons": [
+"Mother-Daughter Ring",
+"Dried Cherry Blossom"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_exhaustion"
+]
+}
+],
+"The Dredge": [
+{
+"rank": 6,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Dragon's Grip",
+"Hex: Hive Mind",
+"Deadlock",
+"Surge"
+],
+"addons": [
+"Field Recorder",
+"Broken Doll"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 76,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Hex: Nothing but Misery",
+"Hex: Scared to Death",
+"Knock Out",
+"Forced Hesitation"
+],
+"addons": [
+"Air Freshener",
+"Iridescent Wooden Plank"
+],
+"tags": [
+"chase",
+"anti_loop",
+"hex",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 99,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Coulrophobia",
+"Pop Goes the Weasel",
+"A Nurse's Calling",
+"Scourge Hook: Gift of Pain"
+],
+"addons": [
+"Sacrificial Knife",
+"Boat Key"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 101,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Dominance",
+"Hex: Undying",
+"Hex: Devour Hope"
+],
+"addons": [
+"Broken Doll",
+"Lavalier Microphone"
+],
+"tags": [
+"hex",
+"tracking",
+"high_risk",
+"slowdown",
+"exposed",
+"anti_item"
+]
+},
+{
+"rank": 268,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Septic Touch",
+"Nowhere to Hide",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Field Recorder",
+"Tilling Blade"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"slowdown",
+"scourge",
+"anti_exhaustion"
+]
+},
+{
+"rank": 411,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Rapid Brutality",
+"Save the Best for Last",
+"Unrelenting",
+"Knock Out"
+],
+"addons": [
+"Ottomarian Writing",
+"Haddie's Calendar"
+],
+"tags": [
+"chase",
+"anti_loop",
+"obsession"
+]
+},
+{
+"rank": 474,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: No One Escapes Death",
+"Game Afoot",
+"Rancor",
+"Blood Warden"
+],
+"addons": [
+"Field Recorder",
+"Lavalier Microphone"
+],
+"tags": [
+"endgame",
+"obsession",
+"chase",
+"anti_loop",
+"tracking",
+"hex",
+"exposed"
+]
+},
+{
+"rank": 556,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Iron Grasp",
+"Territorial Imperative",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Worry Stone",
+"Iridescent Wooden Plank"
+],
+"tags": [
+"basement",
+"tracking",
+"scourge",
+"terror_radius"
+]
+},
+{
+"rank": 653,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Pop Goes the Weasel",
+"Eruption",
+"Unforeseen",
+"Tinkerer"
+],
+"addons": [
+"Ottomarian Writing",
+"Haddie's Calendar"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"snowball",
+"terror_radius"
+]
+},
+{
+"rank": 1103,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Crowd Control",
+"Bamboozle",
+"Cruel Limits",
+"Unbound"
+],
+"addons": [
+"Sacrificial Knife",
+"Broken Doll"
+],
+"tags": [
+"anti_loop",
+"chase",
+"hex",
+"zoning"
+]
+},
+{
+"rank": 1151,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Dying Light",
+"Scourge Hook: Hangman's Trick",
+"None Are Free"
+],
+"addons": [
+"Lavalier Microphone",
+"Tilling Blade"
+],
+"tags": [
+"anti_loop",
+"slowdown",
+"tracking",
+"endgame",
+"scourge",
+"anti_rescue",
+"obsession"
+]
+}
+],
+"The Trapper": [
+{
+"rank": 9,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Franklin's Demise",
+"Nowhere to Hide",
+"Brutal Strength",
+"Unforeseen"
+],
+"addons": [
+"Tension Spring",
+"Honing Stone"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop",
+"ambush",
+"terror_radius",
+"anti_item"
+]
+},
+{
+"rank": 90,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Iron Grasp",
+"Scourge Hook: Monstrous Shrine",
+"Scourge Hook: Gift of Pain"
+],
+"addons": [
+"Bloody Coil",
+"Secondary Coil"
+],
+"tags": [
+"basement",
+"scourge",
+"slowdown",
+"anti_heal",
+"terror_radius"
+]
+},
+{
+"rank": 105,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"A Nurse's Calling",
+"Dissolution",
+"Blood Echo",
+"Thanatophobia"
+],
+"addons": [
+"Rusted Jaws",
+"Lengthened Jaws"
+],
+"tags": [
+"anti_heal",
+"anti_loop",
+"slowdown",
+"tracking",
+"anti_exhaustion"
+]
+},
+{
+"rank": 171,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Thrill of the Hunt",
+"Hex: Plaything",
+"Dominance",
+"Hex: Pentimento"
+],
+"addons": [
+"Trapper Sack",
+"Bloody Coil"
+],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"anti_heal",
+"ambush",
+"anti_item"
+]
+},
+{
+"rank": 237,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Undone",
+"Knock Out",
+"Hubris",
+"Enduring"
+],
+"addons": [
+"Fastening Tools",
+"Coffee Grounds"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"exposed"
+]
+},
+{
+"rank": 238,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Brutal Strength",
+"Rapid Brutality",
+"Grim Embrace"
+],
+"addons": [
+"Iridescent Stone",
+"Secondary Coil"
+],
+"tags": [
+"chase",
+"slowdown",
+"anti_loop",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 390,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Make Your Choice",
+"Scourge Hook: Monstrous Shrine",
+"Agitation",
+"Hex: Crowd Control"
+],
+"addons": [
+"Iridescent Stone",
+"Trapper Sack"
+],
+"tags": [
+"basement",
+"anti_loop",
+"tracking",
+"hex",
+"scourge",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 418,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Iron Maiden",
+"Dissolution",
+"Hex: Huntress Lullaby",
+"Human Greed"
+],
+"addons": [
+"4-Coil Spring Kit",
+"Lengthened Jaws"
+],
+"tags": [
+"tracking",
+"anti_loop",
+"slowdown",
+"hex",
+"anti_heal",
+"exposed",
+"anti_item",
+"lockers"
+]
+},
+{
+"rank": 520,
+"category": "",
+"likes": 0,
+"perks": [
+"Coup de Grâce",
+"Cruel Limits",
+"Fire Up",
+"Bitter Murmur"
+],
+"addons": [],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"zoning"
+]
+},
+{
+"rank": 584,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Face the Darkness",
+"Hex: Thrill of the Hunt",
+"Hex: Undying"
+],
+"addons": [
+"Bloody Coil",
+"Iridescent Stone"
+],
+"tags": [
+"hex",
+"tracking",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 610,
+"category": "",
+"likes": 0,
+"perks": [
+"Fire Up",
+"Surge",
+"Franklin's Demise",
+"Hex: No One Escapes Death"
+],
+"addons": [
+"Iridescent Stone",
+"Trapper Sack"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"hex",
+"endgame",
+"snowball",
+"exposed",
+"anti_item"
+]
+}
+],
+"The Knight": [
+{
+"rank": 10,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Undying",
+"Nowhere to Hide",
+"No Way Out"
+],
+"addons": [
+"Iridescent Company Banner",
+"Town Watch's Torch"
+],
+"tags": [
+"tracking",
+"hex",
+"endgame",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 36,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Pop Goes the Weasel",
+"Nowhere to Hide",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Call to Arms",
+"Town Watch's Torch"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 119,
+"category": "",
+"likes": 1,
+"perks": [
+"Surge",
+"Nowhere to Hide",
+"Call of Brine",
+"Eruption"
+],
+"addons": [
+"Battle Axe Head",
+"Map of the Realm"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 213,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Nowhere to Hide",
+"Dissolution",
+"Overcharge",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Iridescent Company Banner",
+"Knight's Contract"
+],
+"tags": [
+"slowdown",
+"anti_loop",
+"tracking"
+]
+},
+{
+"rank": 215,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Plaything",
+"Hex: Devour Hope",
+"Hex: Pentimento",
+"Hex: Thrill of the Hunt"
+],
+"addons": [
+"Knight's Contract",
+"Map of the Realm"
+],
+"tags": [
+"hex",
+"slowdown",
+"anti_heal",
+"ambush",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 294,
+"category": "",
+"likes": 0,
+"perks": [
+"Nowhere to Hide",
+"Unforeseen",
+"Pop Goes the Weasel",
+"Eruption"
+],
+"addons": [
+"Knight's Contract",
+"Pillaged Mead"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"snowball",
+"terror_radius"
+]
+},
+{
+"rank": 310,
+"category": "fun",
+"likes": 1,
+"perks": [
+"A Nurse's Calling",
+"Deadlock",
+"Hex: Ruin",
+"Remember Me"
+],
+"addons": [
+"Call to Arms",
+"Broken Hilt"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"endgame",
+"anti_heal",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 535,
+"category": "",
+"likes": 1,
+"perks": [
+"Brutal Strength",
+"Nowhere to Hide",
+"Pop Goes the Weasel",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Battle Axe Head",
+"Dried Horsemeat"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 636,
+"category": "",
+"likes": 0,
+"perks": [
+"Blood Warden",
+"Hex: No One Escapes Death",
+"Mad Grit",
+"No Way Out"
+],
+"addons": [
+"Iridescent Company Banner",
+"Sharpened Mount"
+],
+"tags": [
+"endgame",
+"hex",
+"basement",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 1228,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Surveillance",
+"Surge"
+],
+"addons": [
+"Town Watch's Torch",
+"Call to Arms"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"anti_item"
+]
+}
+],
+"The Good Guy": [
+{
+"rank": 11,
+"category": "",
+"likes": 1,
+"perks": [
+"A Nurse's Calling",
+"Scourge Hook: Gift of Pain",
+"Scourge Hook: Pain Resonance",
+"Surge"
+],
+"addons": [
+"Power Drill",
+"Straight Razor"
+],
+"tags": [
+"slowdown",
+"anti_heal",
+"scourge",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 57,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Lethal Pursuer",
+"Friends 'til the End",
+"Bitter Murmur",
+"Tinkerer"
+],
+"addons": [
+"Jump Rope",
+"Running Shoes"
+],
+"tags": [
+"tracking",
+"ambush",
+"snowball",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 92,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Grim Embrace",
+"Scourge Hook: Pain Resonance",
+"Ravenous",
+"No Way Out"
+],
+"addons": [
+"Jump Rope",
+"Power Drill"
+],
+"tags": [
+"slowdown",
+"tracking",
+"endgame",
+"scourge",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 104,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Unnerving Presence",
+"Friends 'til the End",
+"Distressing",
+"Spies from the Shadows"
+],
+"addons": [
+"Rat Poison",
+"Jump Rope"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"terror_radius",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 157,
+"category": "",
+"likes": 0,
+"perks": [
+"Brutal Strength",
+"Agitation",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace"
+],
+"addons": [
+"Power Drill",
+"Jump Rope"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"scourge",
+"basement",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 243,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Hubris",
+"Hex: Two Can Play",
+"Enduring",
+"Spirit Fury"
+],
+"addons": [
+"Rat Poison",
+"Power Drill"
+],
+"tags": [
+"chase",
+"anti_loop",
+"hex",
+"exposed"
+]
+},
+{
+"rank": 260,
+"category": "",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Grim Embrace",
+"Hex: Ruin",
+"Hex: Haunted Ground"
+],
+"addons": [
+"Iridescent Amulet",
+"Power Drill"
+],
+"tags": [
+"slowdown",
+"hex",
+"high_risk",
+"tracking",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 500,
+"category": "",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Alien Instinct",
+"Surge",
+"Mad Grit"
+],
+"addons": [
+"Iridescent Amulet",
+"Straight Razor"
+],
+"tags": [
+"tracking",
+"slowdown",
+"anti_heal",
+"ambush",
+"snowball",
+"basement",
+"anti_rescue"
+]
+},
+{
+"rank": 546,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Hex: Blood Favour",
+"Hex: Crowd Control",
+"Dissolution",
+"Cruel Limits"
+],
+"addons": [
+"Hard Hat",
+"Doll Eyes"
+],
+"tags": [
+"anti_loop",
+"hex",
+"zoning"
+]
+},
+{
+"rank": 739,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Blood Warden",
+"Hex: Wretched Fate",
+"Weave Attunement"
+],
+"addons": [
+"Jump Rope",
+"Power Drill"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"endgame",
+"ambush",
+"anti_item",
+"obsession"
+]
+}
+],
+"The Plague": [
+{
+"rank": 12,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Deadlock",
+"Corrupt Intervention",
+"Secret Project",
+"Spies from the Shadows"
+],
+"addons": [
+"Black Incense",
+"Iridescent Seal"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 23,
+"category": "",
+"likes": 2,
+"perks": [
+"Corrupt Intervention",
+"Infectious Fright",
+"Eruption",
+"Thanatophobia"
+],
+"addons": [
+"Black Incense",
+"Devotee's Amulet"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 60,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Infectious Fright",
+"Grim Embrace",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Iridescent Seal",
+"Devotee's Amulet"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge",
+"slugging",
+"obsession"
+]
+},
+{
+"rank": 136,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Plaything",
+"Hex: Pentimento",
+"Hex: Ruin",
+"Thanatophobia"
+],
+"addons": [
+"Ashen Apple",
+"Devotee's Amulet"
+],
+"tags": [
+"slowdown",
+"hex",
+"anti_heal",
+"ambush",
+"high_risk"
+]
+},
+{
+"rank": 439,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Thanatophobia",
+"Infectious Fright",
+"Forced Hesitation",
+"Distressing"
+],
+"addons": [
+"Devotee's Amulet",
+"Incensed Ointment"
+],
+"tags": [
+"snowball",
+"chase",
+"slowdown",
+"tracking",
+"terror_radius",
+"slugging"
+]
+},
+{
+"rank": 451,
+"category": "fun",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Scourge Hook: Floods of Rage",
+"No Way Out",
+"Lethal Pursuer"
+],
+"addons": [
+"Black Incense",
+"Severed Toe"
+],
+"tags": [
+"tracking",
+"endgame",
+"anti_heal",
+"scourge"
+]
+},
+{
+"rank": 482,
+"category": "",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Hex: Plaything",
+"Thanatophobia",
+"Hex: Blood Favour"
+],
+"addons": [
+"Infected Emetic",
+"Ashen Apple"
+],
+"tags": [
+"slowdown",
+"hex",
+"anti_loop",
+"ambush"
+]
+},
+{
+"rank": 808,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Corrupt Intervention",
+"Mindbreaker",
+"Thrilling Tremors"
+],
+"addons": [
+"Iridescent Seal",
+"Devotee's Amulet"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"slugging",
+"anti_exhaustion"
+]
+},
+{
+"rank": 846,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Bitter Murmur",
+"Corrupt Intervention",
+"Hex: No One Escapes Death",
+"Enduring"
+],
+"addons": [
+"Black Incense",
+"Severed Toe"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"hex",
+"endgame",
+"exposed"
+]
+},
+{
+"rank": 1345,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Bamboozle",
+"Corrupt Intervention",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Iridescent Seal",
+"Black Incense"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 1512,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Overwhelming Presence",
+"Franklin's Demise",
+"Weave Attunement"
+],
+"addons": [
+"Black Incense",
+"Prophylactic Amulet"
+],
+"tags": [
+"tracking",
+"anti_item",
+"ambush",
+"anti_exhaustion"
+]
+}
+],
+"The Nurse": [
+{
+"rank": 13,
+"category": "competitive",
+"likes": 5,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Infectious Fright"
+],
+"addons": [
+"Fragile Wheeze",
+"Ataxic Respiration"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge",
+"slugging",
+"obsession"
+]
+},
+{
+"rank": 115,
+"category": "",
+"likes": 0,
+"perks": [
+"Pop Goes the Weasel",
+"Scourge Hook: Pain Resonance",
+"Agitation",
+"Nowhere to Hide"
+],
+"addons": [
+"Fragile Wheeze",
+"Heavy Panting"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge",
+"basement",
+"terror_radius"
+]
+},
+{
+"rank": 137,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Septic Touch",
+"Lethal Pursuer",
+"Barbecue & Chilli"
+],
+"addons": [
+"Campbell's Last Breath",
+"Fragile Wheeze"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"anti_exhaustion"
+]
+},
+{
+"rank": 256,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Batteries Included",
+"Fire Up",
+"Rapid Brutality",
+"Play with Your Food"
+],
+"addons": [
+"Dull Bracelet",
+"Matchbox"
+],
+"tags": [
+"chase",
+"anti_loop",
+"obsession"
+]
+},
+{
+"rank": 388,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Spies from the Shadows",
+"Languid Touch",
+"Overwhelming Presence",
+"Blood Echo"
+],
+"addons": [],
+"tags": [
+"anti_exhaustion",
+"tracking",
+"anti_heal",
+"anti_item"
+]
+},
+{
+"rank": 461,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Nemesis",
+"Nowhere to Hide",
+"Lethal Pursuer"
+],
+"addons": [
+"Jenner's Last Breath",
+"Campbell's Last Breath"
+],
+"tags": [
+"tracking",
+"obsession",
+"ambush",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 912,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Unrelenting",
+"Rapid Brutality",
+"Hex: Scared to Death"
+],
+"addons": [
+"Torn Bookmark",
+"Ataxic Respiration"
+],
+"tags": [
+"chase",
+"hex",
+"anti_loop",
+"slowdown",
+"tracking",
+"high_risk"
+]
+},
+{
+"rank": 1301,
+"category": "",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Agitation",
+"Mad Grit",
+"Iron Grasp"
+],
+"addons": [
+"Matchbox",
+"Spasmodic Breath"
+],
+"tags": [
+"basement",
+"tracking",
+"snowball",
+"terror_radius",
+"slugging",
+"anti_rescue"
+]
+},
+{
+"rank": 1393,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"I'm All Ears",
+"Scourge Hook: Pain Resonance",
+"Friends 'til the End"
+],
+"addons": [
+"\"Bad Man's\" Last Breath",
+"Heavy Panting"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"snowball",
+"scourge",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 1425,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Infectious Fright",
+"Ultimate Weapon",
+"Hex: Thrill of the Hunt"
+],
+"addons": [
+"Fragile Wheeze",
+"Bad Man Keepsake"
+],
+"tags": [
+"tracking",
+"hex",
+"slowdown",
+"snowball",
+"slugging",
+"high_risk",
+"lockers"
+]
+}
+],
+"The Doctor": [
+{
+"rank": 14,
+"category": "beginner",
+"likes": 3,
+"perks": [
+"Distressing",
+"Sloppy Butcher",
+"Coulrophobia",
+"Unnerving Presence"
+],
+"addons": [
+"\"Calm\" - Carter's Notes",
+"\"Calm\" - Class II"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"tracking",
+"terror_radius"
+]
+},
+{
+"rank": 71,
+"category": "beginner",
+"likes": 2,
+"perks": [
+"Distressing",
+"Unnerving Presence",
+"Hex: Huntress Lullaby",
+"Overcharge"
+],
+"addons": [
+"\"Calm\" - Carter's Notes",
+"\"Calm\" - Class II"
+],
+"tags": [
+"slowdown",
+"anti_heal",
+"hex",
+"terror_radius"
+]
+},
+{
+"rank": 112,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Septic Touch",
+"Sloppy Butcher",
+"Thanatophobia"
+],
+"addons": [
+"Iridescent Queen",
+"\"Discipline\" - Carter's Notes"
+],
+"tags": [
+"anti_heal",
+"tracking",
+"slowdown",
+"anti_exhaustion"
+]
+},
+{
+"rank": 126,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Undying",
+"Hex: Thrill of the Hunt",
+"Hex: Face the Darkness"
+],
+"addons": [
+"\"Calm\" - Carter's Notes",
+"\"Calm\" - Class II"
+],
+"tags": [
+"hex",
+"tracking",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 197,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Starstruck",
+"Oppression",
+"Distressing",
+"Unnerving Presence"
+],
+"addons": [
+"\"Calm\" - Carter's Notes",
+"\"Calm\" - Class II"
+],
+"tags": [
+"slowdown",
+"anti_heal",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 340,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Monitor & Abuse",
+"Infectious Fright",
+"Starstruck",
+"Agitation"
+],
+"addons": [
+"\"Calm\" - Carter's Notes",
+"\"Calm\" - Class II"
+],
+"tags": [
+"terror_radius",
+"tracking",
+"ambush",
+"snowball",
+"basement",
+"slugging",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 360,
+"category": "",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Distressing",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock"
+],
+"addons": [
+"\"Discipline\" - Carter's Notes",
+"High Stimulus Electrode"
+],
+"tags": [
+"slowdown",
+"chase",
+"scourge",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 517,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Pop Goes the Weasel",
+"Hex: Ruin",
+"Scourge Hook: Pain Resonance",
+"Merciless Storm"
+],
+"addons": [
+"Iridescent King",
+"Iridescent Queen"
+],
+"tags": [
+"slowdown",
+"hex",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 788,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Distressing",
+"Barbecue & Chilli",
+"Hex: Thrill of the Hunt"
+],
+"addons": [
+"\"Discipline\" - Carter's Notes",
+"High Stimulus Electrode"
+],
+"tags": [
+"tracking",
+"hex",
+"terror_radius",
+"anti_item"
+]
+},
+{
+"rank": 948,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Hex: Face the Darkness",
+"Hex: Scared to Death",
+"Friends 'til the End"
+],
+"addons": [
+"\"Discipline\" - Carter's Notes",
+"Iridescent King"
+],
+"tags": [
+"tracking",
+"hex",
+"snowball",
+"anti_loop",
+"slugging",
+"exposed",
+"obsession"
+]
+}
+],
+"The Nightmare": [
+{
+"rank": 15,
+"category": "fun",
+"likes": 0,
+"perks": [
+"No Way Out",
+"Hex: No One Escapes Death",
+"Remember Me",
+"Rancor"
+],
+"addons": [
+"Black Box",
+"Class Photo"
+],
+"tags": [
+"endgame",
+"obsession",
+"tracking",
+"hex",
+"exposed"
+]
+},
+{
+"rank": 18,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Undone",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock"
+],
+"addons": [
+"Jump Rope",
+"Unicorn Block"
+],
+"tags": [
+"slowdown",
+"chase",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 140,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Thanatophobia",
+"Tinkerer",
+"Scourge Hook: Pain Resonance",
+"Fire Up"
+],
+"addons": [
+"Jump Rope",
+"\"Z\" Block"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"ambush",
+"scourge"
+]
+},
+{
+"rank": 141,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel",
+"Undone",
+"Scourge Hook: Jagged Compass"
+],
+"addons": [
+"Swing Chains",
+"Jump Rope"
+],
+"tags": [
+"slowdown",
+"scourge",
+"tracking"
+]
+},
+{
+"rank": 181,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Corrupt Intervention",
+"Eruption",
+"Lay Waste"
+],
+"addons": [
+"Nancy's Masterpiece",
+"Jump Rope"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 265,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Undone",
+"Sloppy Butcher",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Jump Rope",
+"Unicorn Block"
+],
+"tags": [
+"slowdown",
+"scourge",
+"tracking",
+"anti_heal",
+"basement"
+]
+},
+{
+"rank": 394,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Fire Up",
+"Lightborn",
+"Forever Entwined",
+"Remember Me"
+],
+"addons": [
+"Pill Bottle",
+"Outdoor Rope"
+],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"endgame",
+"snowball",
+"slugging",
+"anti_item",
+"obsession"
+]
+},
+{
+"rank": 426,
+"category": "",
+"likes": 0,
+"perks": [
+"Dark Arrogance",
+"Unrelenting",
+"Save the Best for Last",
+"Help Wanted"
+],
+"addons": [
+"\"Z\" Block",
+"Jump Rope"
+],
+"tags": [
+"chase",
+"high_risk",
+"obsession"
+]
+}
+],
+"The First": [
+{
+"rank": 16,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Lethal Pursuer",
+"Darkness Revealed",
+"Gearhead",
+"Corrupt Intervention"
+],
+"addons": [],
+"tags": [
+"tracking",
+"slowdown",
+"lockers"
+]
+},
+{
+"rank": 67,
+"category": "advanced",
+"likes": 3,
+"perks": [
+"Overwhelming Presence",
+"Genetic Limits",
+"I'm All Ears",
+"Lethal Pursuer"
+],
+"addons": [
+"Smashed Cassette Deck",
+"Bloody Roller Skate"
+],
+"tags": [
+"tracking",
+"anti_exhaustion",
+"chase",
+"anti_item"
+]
+},
+{
+"rank": 130,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Turn Back the Clock",
+"Overcharge",
+"Merciless Storm"
+],
+"addons": [
+"Gutted Supercom",
+"Shattered Wrist Rocket"
+],
+"tags": [
+"slowdown",
+"hex",
+"high_risk"
+]
+},
+{
+"rank": 200,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Hive Mind",
+"Hex: Pentimento",
+"Hex: Undying"
+],
+"addons": [
+"Neck Tendril",
+"Smashed Cassette Deck"
+],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"anti_heal",
+"high_risk"
+]
+},
+{
+"rank": 208,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Scourge Hook: Pain Resonance",
+"Eruption",
+"Nowhere to Hide"
+],
+"addons": [
+"Neck Tendril",
+"Electrode Cap"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 223,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Eruption",
+"Pop Goes the Weasel",
+"Oppression"
+],
+"addons": [
+"Pizza Goggles",
+"Shattered Wrist Rocket"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 382,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Monitor & Abuse",
+"Grim Embrace",
+"Forced Hesitation",
+"Surge"
+],
+"addons": [
+"Broken Skateboard",
+"Pizza Goggles"
+],
+"tags": [
+"slowdown",
+"snowball",
+"chase",
+"ambush",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 513,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Zanshin Tactics",
+"Nowhere to Hide",
+"Lethal Pursuer",
+"Friends 'til the End"
+],
+"addons": [
+"Smashed Cassette Deck",
+"Mid-Century Radio"
+],
+"tags": [
+"tracking",
+"anti_loop",
+"snowball",
+"exposed",
+"obsession"
+]
+}
+],
+"The Nemesis": [
+{
+"rank": 17,
+"category": "fun",
+"likes": 5,
+"perks": [
+"Pop Goes the Weasel",
+"Call of Brine",
+"Eruption",
+"Discordance"
+],
+"addons": [
+"Licker Tongue",
+"Marvin's Blood"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 41,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Discordance",
+"Nemesis",
+"Friends 'til the End",
+"Turn Back the Clock"
+],
+"addons": [
+"Shattered S.T.A.R.S. Badge",
+"Depleted Ink Ribbon"
+],
+"tags": [
+"tracking",
+"obsession",
+"slowdown",
+"ambush",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 73,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Unrelenting",
+"Dark Arrogance",
+"Save the Best for Last"
+],
+"addons": [
+"Depleted Ink Ribbon",
+"Mikhail's Eye"
+],
+"tags": [
+"chase",
+"tracking",
+"anti_item",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 96,
+"category": "beginner",
+"likes": 1,
+"perks": [
+"Lethal Pursuer",
+"Bitter Murmur",
+"Eruption",
+"Deadlock"
+],
+"addons": [
+"Licker Tongue",
+"Marvin's Blood"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball"
+]
+},
+{
+"rank": 134,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Eruption",
+"Hex: Ruin",
+"Hex: Undying"
+],
+"addons": [
+"Licker Tongue",
+"Marvin's Blood"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"snowball",
+"high_risk"
+]
+},
+{
+"rank": 154,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Dead Man's Switch",
+"Hex: Ruin",
+"Hex: Undying",
+"Scourge Hook: Gift of Pain"
+],
+"addons": [
+"Shattered S.T.A.R.S. Badge",
+"Depleted Ink Ribbon"
+],
+"tags": [
+"slowdown",
+"hex",
+"tracking",
+"anti_heal",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 169,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Dead Man's Switch",
+"Hex: Blood Favour",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Marvin's Blood",
+"Admin Wristband"
+],
+"tags": [
+"slowdown",
+"anti_loop",
+"hex",
+"scourge"
+]
+},
+{
+"rank": 191,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Coup de Grâce",
+"Machine Learning",
+"Hex: No One Escapes Death",
+"Tinkerer"
+],
+"addons": [
+"Ne-α Parasite",
+"Jill's Sandwich"
+],
+"tags": [
+"chase",
+"ambush",
+"tracking",
+"hex",
+"endgame",
+"exposed"
+]
+},
+{
+"rank": 266,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Mad Grit",
+"Agitation",
+"Iron Grasp",
+"Awakened Awareness"
+],
+"addons": [
+"Mikhail's Eye",
+"Brian's Intestine"
+],
+"tags": [
+"basement",
+"anti_rescue",
+"tracking",
+"terror_radius"
+]
+},
+{
+"rank": 675,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Face the Darkness",
+"Make Your Choice",
+"Deathbound",
+"Infectious Fright"
+],
+"addons": [
+"Shattered S.T.A.R.S. Badge",
+"Depleted Ink Ribbon"
+],
+"tags": [
+"tracking",
+"hex",
+"anti_heal",
+"snowball",
+"slugging",
+"exposed"
+]
+}
+],
+"The Ghoul": [
+{
+"rank": 19,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Bamboozle",
+"Brutal Strength",
+"Call of Brine"
+],
+"addons": [
+"Fresh Coffee",
+"CCG ID Card"
+],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"slowdown"
+]
+},
+{
+"rank": 45,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Eruption",
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Kaneki's Satchel",
+"Fresh Coffee"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 56,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Jagged Compass",
+"Pop Goes the Weasel",
+"Scourge Hook: Pain Resonance",
+"Undone"
+],
+"addons": [
+"Iridescent Eye Patch",
+"Blood-Stained Handkerchief"
+],
+"tags": [
+"slowdown",
+"scourge",
+"tracking"
+]
+},
+{
+"rank": 85,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Spirit Fury",
+"Enduring",
+"Barbecue & Chilli",
+"Hubris"
+],
+"addons": [
+"Iridescent Eye Patch",
+"Red-Headed Centipede"
+],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"exposed"
+]
+},
+{
+"rank": 106,
+"category": "fun",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Scourge Hook: Gift of Pain",
+"Leverage",
+"Coulrophobia"
+],
+"addons": [
+"Fresh Coffee",
+"Red Spider Lily"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 168,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Undying",
+"Surveillance",
+"Corrupt Intervention"
+],
+"addons": [
+"Red-Headed Centipede",
+"Fresh Coffee"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"high_risk"
+]
+},
+{
+"rank": 189,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Bitter Murmur",
+"Tinkerer",
+"Friends 'til the End",
+"Lethal Pursuer"
+],
+"addons": [
+"Red-Headed Centipede",
+"Hide's Headphones"
+],
+"tags": [
+"tracking",
+"ambush",
+"snowball",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 203,
+"category": "",
+"likes": 0,
+"perks": [
+"Forever Entwined",
+"Infectious Fright",
+"Agitation",
+"Deadlock"
+],
+"addons": [
+"Fresh Coffee",
+"Kaneki's Satchel"
+],
+"tags": [
+"snowball",
+"slugging",
+"slowdown",
+"tracking",
+"basement",
+"terror_radius"
+]
+},
+{
+"rank": 218,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Hex: Face the Darkness",
+"Hex: Undying",
+"Hex: Ruin",
+"Hex: Plaything"
+],
+"addons": [],
+"tags": [
+"hex",
+"tracking",
+"slowdown",
+"ambush",
+"high_risk"
+]
+},
+{
+"rank": 351,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Thanatophobia",
+"Surge",
+"Genetic Limits",
+"Hysteria"
+],
+"addons": [
+"Red-Headed Centipede",
+"Fresh Coffee"
+],
+"tags": [
+"slowdown",
+"snowball",
+"ambush",
+"anti_exhaustion"
+]
+},
+{
+"rank": 454,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Thrill of the Hunt",
+"Hex: Hive Mind",
+"Hex: No One Escapes Death"
+],
+"addons": [
+"Fresh Coffee",
+"Red-Headed Centipede"
+],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"endgame",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 523,
+"category": "",
+"likes": 0,
+"perks": [
+"Starstruck",
+"Forever Entwined",
+"Infectious Fright",
+"Distressing"
+],
+"addons": [],
+"tags": [
+"snowball",
+"slugging",
+"tracking",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+}
+],
+"The Mastermind": [
+{
+"rank": 20,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Secret Project",
+"Deadlock",
+"Corrupt Intervention",
+"Thrilling Tremors"
+],
+"addons": [
+"Iridescent Uroboros Vial",
+"Bullhorn"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 39,
+"category": "advanced",
+"likes": 4,
+"perks": [
+"Coulrophobia",
+"Hex: Huntress Lullaby",
+"Unnerving Presence",
+"Distressing"
+],
+"addons": [],
+"tags": [
+"anti_heal",
+"slowdown",
+"hex",
+"terror_radius"
+]
+},
+{
+"rank": 100,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Jagged Compass",
+"Undone",
+"Pop Goes the Weasel",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Helicopter Stick",
+"Iridescent Uroboros Vial"
+],
+"tags": [
+"slowdown",
+"scourge",
+"tracking"
+]
+},
+{
+"rank": 160,
+"category": "",
+"likes": 0,
+"perks": [
+"Eruption",
+"Awakened Awareness",
+"Lightborn",
+"Lethal Pursuer"
+],
+"addons": [
+"Chalice (Gold)",
+"R.P.D. Shoulder Walkie"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"anti_item",
+"anti_rescue"
+]
+},
+{
+"rank": 176,
+"category": "",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Brutal Strength",
+"Grim Embrace",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Egg (Gold)",
+"Unicorn Medallion"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"scourge",
+"basement",
+"obsession"
+]
+},
+{
+"rank": 219,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Grim Embrace",
+"Secret Project",
+"Septic Touch",
+"A Nurse's Calling"
+],
+"addons": [
+"Dark Sunglasses",
+"Helicopter Stick"
+],
+"tags": [
+"slowdown",
+"anti_heal",
+"tracking",
+"ambush",
+"anti_exhaustion",
+"obsession"
+]
+},
+{
+"rank": 229,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Brutal Strength",
+"Nowhere to Hide",
+"Eruption",
+"Trail of Torment"
+],
+"addons": [
+"Chalice (Gold)",
+"Leather Gloves"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop",
+"slowdown",
+"ambush",
+"snowball"
+]
+},
+{
+"rank": 230,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Enduring",
+"Eruption",
+"Brutal Strength",
+"Nowhere to Hide"
+],
+"addons": [
+"Unicorn Medallion",
+"Egg (Gold)"
+],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"slowdown",
+"snowball"
+]
+},
+{
+"rank": 284,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Distressing",
+"Unnerving Presence",
+"Hex: Ruin",
+"Coulrophobia"
+],
+"addons": [],
+"tags": [
+"slowdown",
+"anti_heal",
+"hex",
+"terror_radius",
+"high_risk"
+]
+},
+{
+"rank": 381,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Forever Entwined",
+"Hex: Plaything",
+"Turn Back the Clock",
+"Barbecue & Chilli"
+],
+"addons": [
+"Iridescent Uroboros Vial",
+"Video Conference Device"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"ambush",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 407,
+"category": "",
+"likes": 0,
+"perks": [
+"Deadlock",
+"Scourge Hook: Gift of Pain",
+"Hex: Plaything",
+"Hex: No One Escapes Death"
+],
+"addons": [
+"Egg (Gold)",
+"Unicorn Medallion"
+],
+"tags": [
+"slowdown",
+"hex",
+"endgame",
+"anti_heal",
+"ambush",
+"scourge",
+"exposed"
+]
+}
+],
+"The Trickster": [
+{
+"rank": 21,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Bamboozle",
+"Secret Project",
+"Deadlock"
+],
+"addons": [
+"Iridescent Photocard",
+"Ripper Brace"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"ambush",
+"scourge"
+]
+},
+{
+"rank": 183,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Secret Project",
+"Thrilling Tremors",
+"Dead Man's Switch"
+],
+"addons": [
+"Bloody Boa",
+"Melodious Murder"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 209,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Blood Warden",
+"No Way Out",
+"Ravenous",
+"Silent Shadow"
+],
+"addons": [
+"Cut Thru U Single",
+"Bloody Boa"
+],
+"tags": [
+"endgame",
+"tracking",
+"ambush",
+"exposed"
+]
+},
+{
+"rank": 326,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Celestial Witness",
+"Hex: Wretched Fate",
+"Dying Light",
+"Hex: Undying"
+],
+"addons": [],
+"tags": [
+"obsession",
+"slowdown",
+"tracking",
+"hex"
+]
+},
+{
+"rank": 346,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Plaything",
+"Corrupt Intervention",
+"Ultimate Weapon",
+"Deadlock"
+],
+"addons": [
+"Trick Blades",
+"Trick Pouch"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"ambush",
+"lockers"
+]
+},
+{
+"rank": 372,
+"category": "",
+"likes": 0,
+"perks": [
+"Coup de Grâce",
+"Distressing",
+"Corrupt Intervention",
+"Furtive Chase"
+],
+"addons": [],
+"tags": [
+"chase",
+"slowdown",
+"ambush",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 496,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Jagged Compass",
+"Scourge Hook: Hangman's Trick",
+"Scourge Hook: Gift of Pain",
+"Scourge Hook: Floods of Rage"
+],
+"addons": [],
+"tags": [
+"scourge",
+"tracking",
+"slowdown",
+"anti_heal",
+"anti_rescue"
+]
+},
+{
+"rank": 533,
+"category": "",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"No Way Out",
+"Hex: No One Escapes Death",
+"Friends 'til the End"
+],
+"addons": [
+"Caged Heart Shoes",
+"Lucky Blade"
+],
+"tags": [
+"endgame",
+"exposed",
+"tracking",
+"hex",
+"snowball",
+"obsession"
+]
+},
+{
+"rank": 694,
+"category": "",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Coulrophobia",
+"Distressing",
+"Dissolution"
+],
+"addons": [
+"Inferno Wires",
+"Lucky Blade"
+],
+"tags": [
+"anti_loop",
+"tracking",
+"anti_heal",
+"snowball",
+"terror_radius",
+"slugging"
+]
+},
+{
+"rank": 857,
+"category": "",
+"likes": 0,
+"perks": [
+"Languid Touch",
+"Blood Warden",
+"Play with Your Food",
+"Dissolution"
+],
+"addons": [
+"Trick Blades",
+"Edge of Revival Album"
+],
+"tags": [
+"chase",
+"anti_loop",
+"endgame",
+"anti_exhaustion",
+"obsession"
+]
+},
+{
+"rank": 872,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"No Way Out",
+"Deadlock",
+"Lay Waste"
+],
+"addons": [
+"Caged Heart Shoes",
+"Bloody Boa"
+],
+"tags": [
+"slowdown",
+"endgame"
+]
+},
+{
+"rank": 1198,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Crowd Control",
+"Unbound",
+"Dark Arrogance",
+"Cruel Limits"
+],
+"addons": [
+"Ripper Brace",
+"Inferno Wires"
+],
+"tags": [
+"chase",
+"anti_loop",
+"hex",
+"zoning",
+"high_risk"
+]
+}
+],
+"The Hillbilly": [
+{
+"rank": 22,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Iridescent Engravings",
+"Spiked Boots"
+],
+"tags": [
+"slowdown",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 143,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Hex: Ruin",
+"Scourge Hook: Pain Resonance",
+"Tinkerer"
+],
+"addons": [
+"Iridescent Engravings",
+"Spiked Boots"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"ambush",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 182,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Hex: Ruin",
+"Hex: Thrill of the Hunt",
+"Infectious Fright"
+],
+"addons": [
+"Iridescent Engravings",
+"Spiked Boots"
+],
+"tags": [
+"tracking",
+"hex",
+"slowdown",
+"snowball",
+"slugging",
+"high_risk"
+]
+},
+{
+"rank": 206,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Iridescent Engravings",
+"Spiked Boots"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge",
+"anti_item",
+"obsession"
+]
+},
+{
+"rank": 236,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Bamboozle",
+"Scourge Hook: Pain Resonance",
+"Eruption"
+],
+"addons": [
+"Iridescent Engravings",
+"Spiked Boots"
+],
+"tags": [
+"slowdown",
+"tracking",
+"chase",
+"anti_loop",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 313,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Silent Shadow",
+"Discordance",
+"Nowhere to Hide",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Apex Muffler",
+"Spiked Boots"
+],
+"tags": [
+"tracking",
+"slowdown",
+"ambush"
+]
+},
+{
+"rank": 550,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Enduring",
+"I'm All Ears",
+"Whispers",
+"Insidious"
+],
+"addons": [
+"Dad's Boots",
+"Spiked Boots"
+],
+"tags": [
+"chase",
+"tracking",
+"anti_loop",
+"ambush",
+"camping"
+]
+},
+{
+"rank": 638,
+"category": "",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Sloppy Butcher",
+"Deerstalker",
+"Hex: Face the Darkness"
+],
+"addons": [
+"Greased Throttle",
+"Filthy Slippers"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"hex"
+]
+},
+{
+"rank": 736,
+"category": "",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Silent Shadow",
+"Nowhere to Hide",
+"Unforeseen"
+],
+"addons": [
+"Apex Muffler",
+"Filthy Slippers"
+],
+"tags": [
+"tracking",
+"ambush",
+"terror_radius"
+]
+},
+{
+"rank": 764,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"No Way Out",
+"Dead Man's Switch",
+"Deerstalker",
+"Remember Me"
+],
+"addons": [
+"Iridescent Engravings",
+"Low Kickback Chains"
+],
+"tags": [
+"endgame",
+"slowdown",
+"tracking",
+"obsession"
+]
+},
+{
+"rank": 895,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Furtive Chase",
+"Nemesis",
+"Celestial Witness"
+],
+"addons": [
+"Apex Muffler",
+"Iridescent Engravings"
+],
+"tags": [
+"obsession",
+"tracking",
+"ambush",
+"chase",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 1221,
+"category": "",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Scourge Hook: Monstrous Shrine",
+"Scourge Hook: Pain Resonance",
+"Bamboozle"
+],
+"addons": [
+"Iridescent Engravings",
+"Spiked Boots"
+],
+"tags": [
+"scourge",
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"basement"
+]
+}
+],
+"The Huntress": [
+{
+"rank": 26,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Lethal Pursuer",
+"Barbecue & Chilli",
+"A Nurse's Calling",
+"Discordance"
+],
+"addons": [
+"Glowing Concoction",
+"Wooden Fox"
+],
+"tags": [
+"tracking",
+"anti_heal"
+]
+},
+{
+"rank": 66,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Ultimate Weapon",
+"Iron Maiden",
+"Darkness Revealed"
+],
+"addons": [
+"Iridescent Head",
+"Wooden Fox"
+],
+"tags": [
+"tracking",
+"lockers",
+"exposed"
+]
+},
+{
+"rank": 167,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Deerstalker",
+"Hex: Huntress Lullaby",
+"Dying Light",
+"Spies from the Shadows"
+],
+"addons": [
+"Soldier's Puttee",
+"Wooden Fox"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"anti_heal",
+"obsession"
+]
+},
+{
+"rank": 196,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Blood Warden",
+"Bloodhound",
+"Deerstalker",
+"Insidious"
+],
+"addons": [
+"Deerskin Gloves",
+"Glowing Concoction"
+],
+"tags": [
+"tracking",
+"endgame",
+"ambush",
+"camping"
+]
+},
+{
+"rank": 231,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Eruption",
+"Lethal Pursuer",
+"Barbecue & Chilli",
+"Iron Maiden"
+],
+"addons": [
+"Iridescent Head",
+"Rose Root"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"exposed",
+"lockers"
+]
+},
+{
+"rank": 261,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"A Nurse's Calling",
+"Barbecue & Chilli",
+"Deadlock",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Glowing Concoction",
+"Flower Babushka"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"scourge"
+]
+},
+{
+"rank": 410,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Ultimate Weapon",
+"Dark Devotion",
+"Scourge Hook: Gift of Pain",
+"Nemesis"
+],
+"addons": [
+"Begrimed Head",
+"Wooden Fox"
+],
+"tags": [
+"tracking",
+"ambush",
+"obsession",
+"slowdown",
+"anti_heal",
+"scourge",
+"terror_radius",
+"lockers"
+]
+},
+{
+"rank": 498,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Iron Maiden",
+"Save the Best for Last",
+"Ultimate Weapon",
+"Hoarder"
+],
+"addons": [
+"Iridescent Head",
+"Wooden Fox"
+],
+"tags": [
+"tracking",
+"lockers",
+"chase",
+"exposed",
+"anti_item",
+"obsession"
+]
+},
+{
+"rank": 540,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Mindbreaker",
+"Darkness Revealed",
+"Scourge Hook: Pain Resonance",
+"I'm All Ears"
+],
+"addons": [
+"Glowing Concoction",
+"Flower Babushka"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"scourge",
+"anti_exhaustion",
+"lockers"
+]
+},
+{
+"rank": 626,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Agitation",
+"Eruption",
+"Lethal Pursuer",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Flower Babushka",
+"Oak Haft"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge",
+"basement",
+"terror_radius"
+]
+},
+{
+"rank": 723,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Deadlock",
+"Scourge Hook: Gift of Pain",
+"Tinkerer"
+],
+"addons": [
+"Venomous Concoction",
+"Infantry Belt"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"anti_heal",
+"ambush",
+"scourge",
+"high_risk"
+]
+}
+],
+"The Artist": [
+{
+"rank": 27,
+"category": "competitive",
+"likes": 3,
+"perks": [
+"Barbecue & Chilli",
+"Corrupt Intervention",
+"Grim Embrace",
+"Lethal Pursuer"
+],
+"addons": [
+"Severed Hands",
+"O Grief, O Lover"
+],
+"tags": [
+"slowdown",
+"tracking",
+"obsession"
+]
+},
+{
+"rank": 44,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Severed Hands",
+"Festering Carrion"
+],
+"tags": [
+"slowdown",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 70,
+"category": "competitive",
+"likes": 3,
+"perks": [
+"Grim Embrace",
+"Friends 'til the End",
+"Scourge Hook: Monstrous Shrine",
+"Hex: Devour Hope"
+],
+"addons": [
+"Festering Carrion",
+"Thick Tar"
+],
+"tags": [
+"exposed",
+"obsession",
+"slowdown",
+"hex",
+"snowball",
+"scourge",
+"basement",
+"high_risk"
+]
+},
+{
+"rank": 301,
+"category": "",
+"likes": 0,
+"perks": [
+"Genetic Limits",
+"Scourge Hook: Pain Resonance",
+"Barbecue & Chilli",
+"Dead Man's Switch"
+],
+"addons": [
+"O Grief, O Lover",
+"Darkest Ink"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge",
+"anti_exhaustion"
+]
+},
+{
+"rank": 322,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Dead Man's Switch",
+"Knock Out",
+"Corrupt Intervention"
+],
+"addons": [
+"Silver Bell",
+"Velvet Fabric"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"scourge"
+]
+},
+{
+"rank": 376,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Scourge Hook: Pain Resonance",
+"Lethal Pursuer",
+"Nowhere to Hide"
+],
+"addons": [
+"Severed Hands",
+"Festering Carrion"
+],
+"tags": [
+"tracking",
+"slowdown",
+"scourge"
+]
+},
+{
+"rank": 1145,
+"category": "",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Dead Man's Switch",
+"Secret Project",
+"Machine Learning"
+],
+"addons": [
+"Severed Hands",
+"Silver Bell"
+],
+"tags": [
+"slowdown",
+"ambush",
+"chase",
+"tracking"
+]
+},
+{
+"rank": 1321,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Corrupt Intervention",
+"Deadlock",
+"No Way Out"
+],
+"addons": [
+"Thorny Nest",
+"Darkest Ink"
+],
+"tags": [
+"slowdown",
+"endgame",
+"scourge"
+]
+},
+{
+"rank": 1407,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Dead Man's Switch",
+"Knock Out",
+"Phantom Fear"
+],
+"addons": [
+"Matias' Baby Shoes",
+"Severed Hands"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking"
+]
+},
+{
+"rank": 1456,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Phantom Fear",
+"Surge",
+"I'm All Ears",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Ink Egg",
+"O Grief, O Lover"
+],
+"tags": [
+"slowdown",
+"tracking",
+"chase",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 1517,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Scourge Hook: Gift of Pain",
+"Scourge Hook: Floods of Rage",
+"Scourge Hook: Jagged Compass"
+],
+"addons": [
+"Festering Carrion",
+"Thick Tar"
+],
+"tags": [
+"scourge",
+"slowdown",
+"tracking",
+"anti_heal"
+]
+}
+],
+"The Animatronic": [
+{
+"rank": 29,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Secret Project",
+"Thrilling Tremors",
+"Deadlock",
+"Dead Man's Switch"
+],
+"addons": [
+"Foxy's Hook",
+"Security Guard's Badge"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 46,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Nowhere to Hide",
+"Eruption",
+"Scourge Hook: Pain Resonance",
+"Lethal Pursuer"
+],
+"addons": [
+"Endo CPU",
+"Restaurant Menu"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 52,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Fire Up",
+"Help Wanted",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Bonnie's Guitar Strings",
+"Foxy's Hook"
+],
+"tags": [
+"chase",
+"slowdown",
+"anti_loop",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 55,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Agitation",
+"Forever Entwined",
+"Lethal Pursuer",
+"Turn Back the Clock"
+],
+"addons": [
+"Bonnie's Guitar Strings",
+"Foxy's Hook"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"basement",
+"terror_radius",
+"slugging"
+]
+},
+{
+"rank": 59,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Furtive Chase",
+"Dark Devotion",
+"Remember Me"
+],
+"addons": [],
+"tags": [
+"obsession",
+"ambush",
+"chase",
+"endgame",
+"snowball",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 80,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Forever Entwined",
+"Hex: Blood Favour",
+"Hex: Undying",
+"Rapid Brutality"
+],
+"addons": [
+"Foxy's Hook",
+"Endo CPU"
+],
+"tags": [
+"hex",
+"chase",
+"anti_loop",
+"tracking",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 91,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Eruption",
+"Pop Goes the Weasel",
+"Mindbreaker",
+"Corrupt Intervention"
+],
+"addons": [
+"Bonnie's Guitar Strings",
+"Restaurant Menu"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"anti_exhaustion"
+]
+},
+{
+"rank": 298,
+"category": "",
+"likes": 0,
+"perks": [
+"Fire Up",
+"Hex: Ruin",
+"Hex: Undying",
+"Blood Warden"
+],
+"addons": [
+"Loot Bag",
+"Bonnie's Guitar Strings"
+],
+"tags": [
+"hex",
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"endgame",
+"high_risk"
+]
+},
+{
+"rank": 329,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Dragon's Grip",
+"Oppression",
+"Scourge Hook: Gift of Pain",
+"Help Wanted"
+],
+"addons": [
+"Iridescent Remnant",
+"Bonnie's Guitar Strings"
+],
+"tags": [
+"slowdown",
+"chase",
+"tracking",
+"anti_heal",
+"scourge",
+"exposed"
+]
+},
+{
+"rank": 468,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Dark Arrogance",
+"Cruel Limits",
+"Dead Man's Switch",
+"Distressing"
+],
+"addons": [
+"Rotten Pizza",
+"Freddy's Hat"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"zoning",
+"terror_radius",
+"high_risk"
+]
+},
+{
+"rank": 659,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Ravenous",
+"Agitation",
+"Mad Grit",
+"Starstruck"
+],
+"addons": [
+"Restaurant Menu",
+"Purple Guy Drawing"
+],
+"tags": [
+"basement",
+"exposed",
+"anti_rescue",
+"tracking",
+"terror_radius"
+]
+},
+{
+"rank": 670,
+"category": "",
+"likes": 0,
+"perks": [
+"Iron Maiden",
+"Ultimate Weapon",
+"Pop Goes the Weasel",
+"Nowhere to Hide"
+],
+"addons": [
+"Endo CPU",
+"Foxy's Hook"
+],
+"tags": [
+"tracking",
+"lockers",
+"slowdown",
+"exposed"
+]
+}
+],
+"The Deathslinger": [
+{
+"rank": 30,
+"category": "",
+"likes": 1,
+"perks": [
+"Deerstalker",
+"Surge",
+"Save the Best for Last",
+"Turn Back the Clock"
+],
+"addons": [
+"Bayshore's Cigar",
+"Jaw Smasher"
+],
+"tags": [
+"slowdown",
+"chase",
+"tracking",
+"snowball",
+"obsession"
+]
+},
+{
+"rank": 42,
+"category": "",
+"likes": 0,
+"perks": [
+"Surge",
+"Grim Embrace",
+"Dead Man's Switch",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Tin Oil Can",
+"Spit Polish Rag"
+],
+"tags": [
+"slowdown",
+"snowball",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 145,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Dead Man's Switch",
+"Sloppy Butcher",
+"Hex: No One Escapes Death",
+"Tinkerer"
+],
+"addons": [
+"Rickety Chain",
+"Modified Ammo Belt"
+],
+"tags": [
+"tracking",
+"slowdown",
+"hex",
+"endgame",
+"anti_heal",
+"ambush",
+"exposed"
+]
+},
+{
+"rank": 226,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Monitor & Abuse",
+"Lay Waste",
+"Discordance",
+"Dragon's Grip"
+],
+"addons": [
+"Marshal's Badge",
+"Gold Creek Whiskey"
+],
+"tags": [
+"tracking",
+"slowdown",
+"ambush",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 273,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Agitation",
+"Iron Grasp",
+"Distressing",
+"Starstruck"
+],
+"addons": [
+"Iridescent Coin",
+"Warden's Keys"
+],
+"tags": [
+"basement",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 312,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Celestial Witness",
+"Unrelenting",
+"Dark Arrogance"
+],
+"addons": [
+"Warden's Keys",
+"Tin Oil Can"
+],
+"tags": [
+"chase",
+"obsession",
+"tracking",
+"high_risk"
+]
+},
+{
+"rank": 614,
+"category": "",
+"likes": 0,
+"perks": [
+"Insidious",
+"Leverage",
+"Spies from the Shadows",
+"I'm All Ears"
+],
+"addons": [
+"Honey Locust Thorn",
+"Rickety Chain"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_heal",
+"ambush",
+"camping"
+]
+},
+{
+"rank": 738,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Monitor & Abuse",
+"Mindbreaker",
+"Lethal Pursuer",
+"Friends 'til the End"
+],
+"addons": [
+"Gold Creek Whiskey",
+"Marshal's Badge"
+],
+"tags": [
+"tracking",
+"ambush",
+"snowball",
+"terror_radius",
+"exposed",
+"anti_exhaustion",
+"obsession"
+]
+},
+{
+"rank": 785,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Blood Favour",
+"Hex: Scared to Death",
+"Hex: Two Can Play",
+"Shattered Hope"
+],
+"addons": [],
+"tags": [
+"hex",
+"anti_loop",
+"tracking",
+"chase"
+]
+}
+],
+"The Blight": [
+{
+"rank": 31,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Grim Embrace",
+"Scourge Hook: Pain Resonance",
+"Dead Man's Switch"
+],
+"addons": [
+"Blighted Crow",
+"Alchemist's Ring"
+],
+"tags": [
+"slowdown",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 53,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Eruption",
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Blighted Rat",
+"Blighted Crow"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 153,
+"category": "beginner",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Hex: Blood Favour",
+"Hex: Undying",
+"Hex: Ruin"
+],
+"addons": [
+"Compound Thirty-Three",
+"Blighted Crow"
+],
+"tags": [
+"hex",
+"slowdown",
+"anti_loop",
+"tracking",
+"high_risk"
+]
+},
+{
+"rank": 159,
+"category": "",
+"likes": 0,
+"perks": [
+"Coulrophobia",
+"Infectious Fright",
+"Hex: Ruin",
+"Hex: Undying"
+],
+"addons": [
+"Blighted Crow",
+"Blighted Rat"
+],
+"tags": [
+"tracking",
+"hex",
+"slowdown",
+"anti_heal",
+"snowball",
+"slugging",
+"high_risk"
+]
+},
+{
+"rank": 267,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Hex: Undying",
+"Hex: Ruin",
+"Lethal Pursuer"
+],
+"addons": [
+"Compound Thirty-Three",
+"Blighted Crow"
+],
+"tags": [
+"tracking",
+"hex",
+"slowdown",
+"high_risk"
+]
+},
+{
+"rank": 370,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Phantom Fear",
+"Pop Goes the Weasel",
+"Barbecue & Chilli",
+"Nowhere to Hide"
+],
+"addons": [
+"Alchemist's Ring",
+"Iridescent Blight Tag"
+],
+"tags": [
+"tracking",
+"slowdown"
+]
+},
+{
+"rank": 494,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Coulrophobia",
+"Distressing",
+"Infectious Fright",
+"Lethal Pursuer"
+],
+"addons": [
+"Iridescent Blight Tag",
+"Shredded Notes"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"snowball",
+"terror_radius",
+"slugging"
+]
+},
+{
+"rank": 515,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Hex: Blood Favour",
+"Bitter Murmur",
+"Machine Learning",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Alchemist's Ring",
+"Compound Thirty-Three"
+],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"hex",
+"ambush",
+"scourge",
+"basement"
+]
+},
+{
+"rank": 818,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Phantom Fear",
+"Friends 'til the End",
+"Turn Back the Clock"
+],
+"addons": [],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 943,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Mindbreaker",
+"Nowhere to Hide",
+"Oppression",
+"Trail of Torment"
+],
+"addons": [
+"Umbra Salts",
+"Compound Twenty-One"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"anti_exhaustion"
+]
+},
+{
+"rank": 1166,
+"category": "",
+"likes": 0,
+"perks": [
+"Mad Grit",
+"A Nurse's Calling",
+"Hex: Face the Darkness",
+"Overwhelming Presence"
+],
+"addons": [
+"Canker Thorn"
+],
+"tags": [
+"tracking",
+"hex",
+"anti_heal",
+"basement",
+"anti_item",
+"anti_rescue",
+"anti_exhaustion"
+]
+}
+],
+"The Clown": [
+{
+"rank": 32,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Save the Best for Last",
+"Surge",
+"Rapid Brutality"
+],
+"addons": [
+"Cigar Box",
+"Garish Make-Up Kit"
+],
+"tags": [
+"chase",
+"slowdown",
+"snowball",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 40,
+"category": "fun",
+"likes": 3,
+"perks": [
+"Batteries Included",
+"Rapid Brutality",
+"Save the Best for Last",
+"Play with Your Food"
+],
+"addons": [
+"Cheap Gin Bottle",
+"Garish Make-Up Kit"
+],
+"tags": [
+"chase",
+"obsession"
+]
+},
+{
+"rank": 84,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Pop Goes the Weasel",
+"Deadlock",
+"Hex: Plaything",
+"Sloppy Butcher"
+],
+"addons": [
+"Flask of Bleach",
+"Ether 15 Vol%"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"anti_heal",
+"ambush"
+]
+},
+{
+"rank": 107,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Bamboozle"
+],
+"addons": [
+"Cheap Gin Bottle",
+"Garish Make-Up Kit"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 201,
+"category": "",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"No Way Out",
+"Rapid Brutality",
+"Batteries Included"
+],
+"addons": [
+"Sticky Soda Bottle",
+"Cheap Gin Bottle"
+],
+"tags": [
+"chase",
+"endgame",
+"obsession"
+]
+},
+{
+"rank": 207,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Hex: No One Escapes Death",
+"Pop Goes the Weasel",
+"Tinkerer",
+"Sloppy Butcher"
+],
+"addons": [
+"Garish Make-Up Kit",
+"Cheap Gin Bottle"
+],
+"tags": [
+"tracking",
+"slowdown",
+"hex",
+"endgame",
+"anti_heal",
+"ambush",
+"exposed"
+]
+},
+{
+"rank": 314,
+"category": "",
+"likes": 0,
+"perks": [
+"Dark Arrogance",
+"Help Wanted",
+"Unrelenting",
+"Save the Best for Last"
+],
+"addons": [
+"Cheap Gin Bottle",
+"Garish Make-Up Kit"
+],
+"tags": [
+"chase",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 320,
+"category": "beginner",
+"likes": 1,
+"perks": [
+"Pop Goes the Weasel",
+"Tinkerer",
+"Bamboozle",
+"Enduring"
+],
+"addons": [],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 796,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Distressing",
+"Starstruck",
+"Deerstalker"
+],
+"addons": [
+"Garish Make-Up Kit",
+"Cheap Gin Bottle"
+],
+"tags": [
+"terror_radius",
+"tracking",
+"basement",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 863,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Lightborn",
+"Machine Learning",
+"Eruption"
+],
+"addons": [
+"Ether 15 Vol%",
+"Flask of Bleach"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"ambush",
+"snowball",
+"anti_item"
+]
+},
+{
+"rank": 991,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Agitation",
+"Forever Entwined",
+"Batteries Included"
+],
+"addons": [
+"Ether 15 Vol%",
+"Flask of Bleach"
+],
+"tags": [
+"chase",
+"snowball",
+"basement",
+"terror_radius",
+"slugging",
+"obsession"
+]
+}
+],
+"The Unknown": [
+{
+"rank": 37,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Eruption",
+"Call of Brine",
+"Nowhere to Hide",
+"Unforeseen"
+],
+"addons": [
+"Captured by the Dark",
+"Obscure Game Cartridge"
+],
+"tags": [
+"tracking",
+"slowdown",
+"ambush",
+"snowball",
+"terror_radius"
+]
+},
+{
+"rank": 82,
+"category": "beginner",
+"likes": 2,
+"perks": [
+"Furtive Chase",
+"Unforeseen",
+"Tinkerer",
+"Machine Learning"
+],
+"addons": [
+"Obscure Game Cartridge",
+"Footprint Cast"
+],
+"tags": [
+"ambush",
+"chase",
+"tracking",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 94,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Nowhere to Hide",
+"Barbecue & Chilli",
+"Darkness Revealed",
+"Hex: Face the Darkness"
+],
+"addons": [
+"Sketch Attempt",
+"Blurry Photo"
+],
+"tags": [
+"tracking",
+"hex",
+"lockers"
+]
+},
+{
+"rank": 118,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Nemesis",
+"Friends 'til the End",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock"
+],
+"addons": [
+"Footprint Cast",
+"Blurry Photo"
+],
+"tags": [
+"slowdown",
+"obsession",
+"tracking",
+"ambush",
+"snowball",
+"scourge",
+"exposed"
+]
+},
+{
+"rank": 463,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Plaything",
+"Hex: Retribution",
+"Deathbound",
+"Hysteria"
+],
+"addons": [
+"Device of Undisclosed Origin",
+"Footprint Cast"
+],
+"tags": [
+"ambush",
+"tracking",
+"hex",
+"anti_heal",
+"snowball"
+]
+},
+{
+"rank": 541,
+"category": "",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Hex: Face the Darkness",
+"Phantom Fear",
+"Dark Devotion"
+],
+"addons": [],
+"tags": [
+"tracking",
+"hex",
+"ambush",
+"snowball",
+"terror_radius",
+"slugging",
+"obsession"
+]
+},
+{
+"rank": 542,
+"category": "",
+"likes": 0,
+"perks": [
+"Unforeseen",
+"Mindbreaker",
+"Fire Up",
+"Monitor & Abuse"
+],
+"addons": [
+"Device of Undisclosed Origin",
+"Notebook of Theories"
+],
+"tags": [
+"ambush",
+"terror_radius",
+"chase",
+"anti_loop",
+"anti_exhaustion"
+]
+},
+{
+"rank": 598,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Unforeseen",
+"Hex: Haunted Ground",
+"Hex: Plaything",
+"Barbecue & Chilli"
+],
+"addons": [
+"Device of Undisclosed Origin",
+"Obscure Game Cartridge"
+],
+"tags": [
+"hex",
+"ambush",
+"tracking",
+"terror_radius",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 854,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Turn Back the Clock",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Serum Vial",
+"B-Movie Poster"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 914,
+"category": "",
+"likes": 1,
+"perks": [
+"Nowhere to Hide",
+"Dragon's Grip",
+"Trail of Torment",
+"Insidious"
+],
+"addons": [
+"Obscure Game Cartridge",
+"Last Known Recording"
+],
+"tags": [
+"tracking",
+"ambush",
+"exposed",
+"camping"
+]
+},
+{
+"rank": 1079,
+"category": "",
+"likes": 0,
+"perks": [
+"Human Greed",
+"Hoarder",
+"Franklin's Demise",
+"Weave Attunement"
+],
+"addons": [],
+"tags": [
+"tracking",
+"anti_item",
+"ambush"
+]
+},
+{
+"rank": 1494,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Awakened Awareness",
+"Starstruck",
+"Scourge Hook: Pain Resonance",
+"Agitation"
+],
+"addons": [
+"Front-Page Article",
+"Notebook of Theories"
+],
+"tags": [
+"anti_rescue",
+"slowdown",
+"tracking",
+"scourge",
+"basement",
+"terror_radius",
+"exposed"
+]
+}
+],
+"The Executioner": [
+{
+"rank": 38,
+"category": "advanced",
+"likes": 2,
+"perks": [
+"Trail of Torment",
+"Tinkerer",
+"Nowhere to Hide",
+"Sloppy Butcher"
+],
+"addons": [
+"Obsidian Goblet",
+"Scarlet Egg"
+],
+"tags": [
+"tracking",
+"ambush",
+"anti_heal"
+]
+},
+{
+"rank": 54,
+"category": "",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Eruption",
+"I'm All Ears",
+"Batteries Included"
+],
+"addons": [
+"Dead Butterfly",
+"Forgotten Videotape"
+],
+"tags": [
+"tracking",
+"chase",
+"snowball",
+"slowdown",
+"slugging"
+]
+},
+{
+"rank": 68,
+"category": "",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Nowhere to Hide",
+"Scourge Hook: Pain Resonance",
+"Eruption"
+],
+"addons": [
+"Misty Day, Remains of Judgement",
+"Forgotten Videotape"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 111,
+"category": "beginner",
+"likes": 1,
+"perks": [
+"Whispers",
+"Help Wanted",
+"Eruption",
+"Hex: Face the Darkness"
+],
+"addons": [
+"Scarlet Egg",
+"Obsidian Goblet"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"hex",
+"snowball"
+]
+},
+{
+"rank": 232,
+"category": "fun",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Discordance",
+"Alien Instinct",
+"Monitor & Abuse"
+],
+"addons": [
+"Iridescent Seal of Metatron",
+"Tablet of the Oppressor"
+],
+"tags": [
+"tracking",
+"ambush",
+"anti_heal",
+"terror_radius"
+]
+},
+{
+"rank": 349,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Gearhead",
+"Turn Back the Clock",
+"Predator"
+],
+"addons": [
+"Iridescent Seal of Metatron",
+"Misty Day, Remains of Judgement"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"anti_heal"
+]
+},
+{
+"rank": 398,
+"category": "",
+"likes": 0,
+"perks": [
+"Zanshin Tactics",
+"I'm All Ears",
+"Lay Waste",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Scarlet Egg",
+"Iridescent Seal of Metatron"
+],
+"tags": [
+"slowdown",
+"tracking",
+"chase",
+"anti_loop"
+]
+},
+{
+"rank": 470,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Eruption",
+"Dragon's Grip",
+"Lay Waste",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Obsidian Goblet",
+"Forgotten Videotape"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge",
+"exposed"
+]
+},
+{
+"rank": 663,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Secret Project",
+"Grim Embrace",
+"Dead Man's Switch",
+"A Nurse's Calling"
+],
+"addons": [
+"Crimson Ceremony Book",
+"Misty Day, Remains of Judgement"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"ambush",
+"obsession"
+]
+},
+{
+"rank": 1120,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Secret Project",
+"Thrilling Tremors",
+"Forever Entwined"
+],
+"addons": [
+"Crimson Ceremony Book",
+"Cinderella Music Box"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"snowball",
+"basement",
+"terror_radius",
+"slugging"
+]
+}
+],
+"The Pig": [
+{
+"rank": 43,
+"category": "fun",
+"likes": 2,
+"perks": [
+"Gearhead",
+"Spies from the Shadows",
+"Nowhere to Hide",
+"Hex: Plaything"
+],
+"addons": [
+"Tampered Timer",
+"Jigsaw's Sketch"
+],
+"tags": [
+"tracking",
+"hex",
+"ambush"
+]
+},
+{
+"rank": 51,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Deerstalker",
+"Sloppy Butcher",
+"Dragon's Grip",
+"Make Your Choice"
+],
+"addons": [
+"Amanda's Letter",
+"Tampered Timer"
+],
+"tags": [
+"tracking",
+"exposed",
+"anti_heal"
+]
+},
+{
+"rank": 131,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Agitation",
+"Scourge Hook: Pain Resonance",
+"Scourge Hook: Gift of Pain",
+"Save the Best for Last"
+],
+"addons": [
+"Video Tape",
+"Rules Set No.2"
+],
+"tags": [
+"slowdown",
+"scourge",
+"chase",
+"anti_heal",
+"basement",
+"terror_radius",
+"obsession"
+]
+},
+{
+"rank": 161,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Phantom Fear",
+"Hex: Thrill of the Hunt",
+"Hex: Face the Darkness",
+"Ultimate Weapon"
+],
+"addons": [
+"Tampered Timer",
+"Crate of Gears"
+],
+"tags": [
+"tracking",
+"hex",
+"lockers"
+]
+},
+{
+"rank": 216,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Face the Darkness",
+"Ultimate Weapon",
+"Infectious Fright",
+"Monitor & Abuse"
+],
+"addons": [
+"Crate of Gears",
+"Bag of Gears"
+],
+"tags": [
+"tracking",
+"hex",
+"ambush",
+"snowball",
+"terror_radius",
+"slugging",
+"lockers"
+]
+},
+{
+"rank": 254,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Deadlock",
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel",
+"Brutal Strength"
+],
+"addons": [
+"Crate of Gears",
+"Tampered Timer"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"scourge"
+]
+},
+{
+"rank": 258,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Deadlock",
+"Corrupt Intervention",
+"No Way Out"
+],
+"addons": [
+"Amanda's Secret",
+"Rules Set No.2"
+],
+"tags": [
+"slowdown",
+"chase",
+"endgame",
+"obsession"
+]
+},
+{
+"rank": 281,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Bamboozle",
+"Hex: Ruin",
+"Ultimate Weapon",
+"Hex: Huntress Lullaby"
+],
+"addons": [
+"Crate of Gears",
+"Tampered Timer"
+],
+"tags": [
+"slowdown",
+"hex",
+"chase",
+"anti_loop",
+"tracking",
+"anti_heal",
+"high_risk",
+"lockers"
+]
+},
+{
+"rank": 443,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Plaything",
+"Scourge Hook: Pain Resonance",
+"Hex: Pentimento"
+],
+"addons": [
+"Workshop Grease",
+"Last Will"
+],
+"tags": [
+"slowdown",
+"hex",
+"anti_heal",
+"ambush",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 446,
+"category": "",
+"likes": 0,
+"perks": [
+"Insidious",
+"Play with Your Food",
+"Barbecue & Chilli",
+"Silent Shadow"
+],
+"addons": [
+"Amanda's Letter",
+"Jigsaw's Sketch"
+],
+"tags": [
+"ambush",
+"chase",
+"tracking",
+"camping",
+"obsession"
+]
+},
+{
+"rank": 567,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Forced Penance",
+"Save the Best for Last",
+"No Way Out",
+"Corrupt Intervention"
+],
+"addons": [
+"Interlocking Razor",
+"Combat Straps"
+],
+"tags": [
+"chase",
+"slowdown",
+"endgame",
+"anti_heal",
+"anti_rescue",
+"obsession"
+]
+},
+{
+"rank": 688,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Ultimate Weapon",
+"Hex: The Third Seal",
+"Septic Touch",
+"Mindbreaker"
+],
+"addons": [
+"Face Mask",
+"Video Tape"
+],
+"tags": [
+"anti_exhaustion",
+"tracking",
+"hex",
+"anti_heal",
+"ambush",
+"lockers"
+]
+}
+],
+"The Shape": [
+{
+"rank": 47,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Bamboozle",
+"Eruption",
+"Forever Entwined",
+"Discordance"
+],
+"addons": [
+"Glass Fragment",
+"Mirror Shard"
+],
+"tags": [
+"tracking",
+"snowball",
+"chase",
+"anti_loop",
+"slowdown",
+"slugging"
+]
+},
+{
+"rank": 62,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Play with Your Food",
+"Bamboozle",
+"Corrupt Intervention"
+],
+"addons": [
+"Lock of Hair",
+"Memorial Flower"
+],
+"tags": [
+"chase",
+"obsession",
+"anti_loop",
+"slowdown",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 83,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Hex: No One Escapes Death",
+"Bitter Murmur",
+"Rancor",
+"No Way Out"
+],
+"addons": [
+"Vanity Mirror",
+"Lock of Hair"
+],
+"tags": [
+"endgame",
+"tracking",
+"hex",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 120,
+"category": "fun",
+"likes": 0,
+"perks": [
+"All-Shaking Thunder",
+"Coup de Grâce",
+"Ravenous",
+"Rapid Brutality"
+],
+"addons": [
+"Hair Brush",
+"Fragrant Tuft of Hair"
+],
+"tags": [
+"chase",
+"tracking",
+"exposed"
+]
+},
+{
+"rank": 149,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Furtive Chase",
+"Friends 'til the End",
+"Agitation",
+"Ravenous"
+],
+"addons": [
+"Judith's Tombstone",
+"J. Myers Memorial"
+],
+"tags": [
+"exposed",
+"obsession",
+"chase",
+"tracking",
+"ambush",
+"snowball",
+"basement",
+"terror_radius"
+]
+},
+{
+"rank": 282,
+"category": "",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Deadlock",
+"Play with Your Food"
+],
+"addons": [
+"J. Myers Memorial",
+"Dead Rabbit"
+],
+"tags": [
+"slowdown",
+"chase",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 345,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: No One Escapes Death",
+"Starstruck",
+"Hubris"
+],
+"addons": [],
+"tags": [
+"exposed",
+"hex",
+"chase",
+"endgame",
+"anti_rescue",
+"high_risk"
+]
+},
+{
+"rank": 457,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Unrelenting",
+"Spies from the Shadows",
+"Sloppy Butcher"
+],
+"addons": [
+"Boyfriend's Memo",
+"Glass Fragment"
+],
+"tags": [
+"chase",
+"tracking",
+"anti_heal",
+"obsession"
+]
+},
+{
+"rank": 524,
+"category": "",
+"likes": 0,
+"perks": [
+"Agitation",
+"Hex: Plaything",
+"Hex: No One Escapes Death",
+"Insidious"
+],
+"addons": [
+"Judith's Tombstone",
+"Vanity Mirror"
+],
+"tags": [
+"hex",
+"ambush",
+"endgame",
+"basement",
+"terror_radius",
+"exposed",
+"camping"
+]
+},
+{
+"rank": 957,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Lightborn",
+"Ravenous",
+"Forever Entwined"
+],
+"addons": [
+"Judith's Tombstone",
+"J. Myers Memorial"
+],
+"tags": [
+"tracking",
+"snowball",
+"basement",
+"terror_radius",
+"slugging",
+"exposed",
+"anti_item"
+]
+}
+],
+"The Singularity": [
+{
+"rank": 48,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Machine Learning",
+"Pop Goes the Weasel",
+"Tinkerer",
+"Barbecue & Chilli"
+],
+"addons": [
+"Denied Requisition Form",
+"Crew Manifest"
+],
+"tags": [
+"tracking",
+"ambush",
+"chase",
+"slowdown"
+]
+},
+{
+"rank": 81,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Infectious Fright",
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel",
+"Sloppy Butcher"
+],
+"addons": [
+"Denied Requisition Form",
+"Cremated Remains"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"scourge",
+"slugging"
+]
+},
+{
+"rank": 222,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Bamboozle",
+"Brutal Strength",
+"Superior Anatomy",
+"Rapid Brutality"
+],
+"addons": [
+"Foreign Plant Fibres",
+"Kid's Ball Glove"
+],
+"tags": [
+"chase",
+"anti_loop"
+]
+},
+{
+"rank": 252,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Surge",
+"Friends 'til the End",
+"Dead Man's Switch"
+],
+"addons": [
+"Foreign Plant Fibres",
+"Nanomachine Gel"
+],
+"tags": [
+"slowdown",
+"snowball",
+"scourge",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 402,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel",
+"Hex: Ruin",
+"Hex: Undying"
+],
+"addons": [
+"Nanomachine Gel",
+"Diagnostic Tool (Repair)"
+],
+"tags": [
+"slowdown",
+"hex",
+"tracking",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 405,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Trail of Torment",
+"Help Wanted",
+"Gearhead",
+"Machine Learning"
+],
+"addons": [
+"Android Arm",
+"Diagnostic Tool (Repair)"
+],
+"tags": [
+"chase",
+"ambush",
+"tracking"
+]
+},
+{
+"rank": 415,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Franklin's Demise",
+"Weave Attunement",
+"Scourge Hook: Pain Resonance",
+"Rapid Brutality"
+],
+"addons": [
+"Crew Manifest",
+"Spent Oxygen Tank"
+],
+"tags": [
+"tracking",
+"anti_item",
+"chase",
+"slowdown",
+"ambush",
+"scourge"
+]
+},
+{
+"rank": 568,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Sloppy Butcher",
+"Surge",
+"Mindbreaker"
+],
+"addons": [
+"Nutritional Slurry",
+"Diagnostic Tool (Repair)"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"anti_exhaustion"
+]
+},
+{
+"rank": 681,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: No One Escapes Death",
+"Hex: Devour Hope",
+"Hex: Undying",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [],
+"tags": [
+"hex",
+"exposed",
+"slowdown",
+"tracking",
+"endgame",
+"scourge",
+"high_risk"
+]
+}
+],
+"The Wraith": [
+{
+"rank": 50,
+"category": "competitive",
+"likes": 2,
+"perks": [
+"Bamboozle",
+"Brutal Strength",
+"Turn Back the Clock",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"\"Shadow Dance\" - Blood",
+"\"The Serpent\" - Soot"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"scourge"
+]
+},
+{
+"rank": 173,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Forced Penance",
+"Lightborn",
+"Overwhelming Presence",
+"Iron Grasp"
+],
+"addons": [],
+"tags": [
+"tracking",
+"anti_item",
+"anti_heal",
+"basement",
+"anti_rescue",
+"anti_exhaustion"
+]
+},
+{
+"rank": 199,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Sloppy Butcher",
+"A Nurse's Calling"
+],
+"addons": [
+"\"Blind Warrior\" - White",
+"\"Swift Hunt\" - Blood"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"scourge"
+]
+},
+{
+"rank": 235,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Enduring",
+"Spirit Fury",
+"Hubris",
+"Knock Out"
+],
+"addons": [
+"\"Shadow Dance\" - Blood",
+"\"Shadow Dance\" - White"
+],
+"tags": [
+"chase",
+"anti_loop",
+"exposed"
+]
+},
+{
+"rank": 270,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Blood Favour",
+"Hex: Undying",
+"Scourge Hook: Pain Resonance",
+"Help Wanted"
+],
+"addons": [
+"\"Windstorm\" - Blood",
+"\"Swift Hunt\" - Blood"
+],
+"tags": [
+"hex",
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 359,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Pop Goes the Weasel",
+"Tinkerer",
+"A Nurse's Calling",
+"Sloppy Butcher"
+],
+"addons": [
+"\"Windstorm\" - Blood",
+"\"Swift Hunt\" - Blood"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"slowdown",
+"ambush"
+]
+},
+{
+"rank": 422,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Celestial Witness",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock"
+],
+"addons": [
+"\"Windstorm\" - Blood",
+"\"The Serpent\" - Soot"
+],
+"tags": [
+"slowdown",
+"obsession",
+"chase",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 564,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Pop Goes the Weasel",
+"Undone",
+"Agitation",
+"Starstruck"
+],
+"addons": [
+"\"Shadow Dance\" - Blood",
+"\"The Serpent\" - Soot"
+],
+"tags": [
+"slowdown",
+"basement",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 724,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Silent Shadow",
+"Call of Brine",
+"Friends 'til the End",
+"Nemesis"
+],
+"addons": [
+"\"Windstorm\" - Blood",
+"Coxcombed Clapper"
+],
+"tags": [
+"tracking",
+"ambush",
+"obsession",
+"slowdown",
+"snowball",
+"exposed"
+]
+},
+{
+"rank": 833,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Remember Me",
+"Hex: No One Escapes Death",
+"Turn Back the Clock",
+"Eruption"
+],
+"addons": [
+"\"The Serpent\" - Soot",
+"\"Shadow Dance\" - Blood"
+],
+"tags": [
+"slowdown",
+"endgame",
+"tracking",
+"hex",
+"snowball",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 986,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Pentimento",
+"Hex: Devour Hope",
+"Hex: Undying",
+"Hex: Plaything"
+],
+"addons": [],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"anti_heal",
+"ambush",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 1317,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Wretched Fate",
+"Lightborn",
+"Rapid Brutality",
+"Ultimate Weapon"
+],
+"addons": [
+"\"All Seeing\" - Spirit"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"hex",
+"anti_item",
+"obsession",
+"lockers"
+]
+}
+],
+"The Krasue": [
+{
+"rank": 58,
+"category": "competitive",
+"likes": 1,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Hex: Overture of Doom",
+"Deadlock",
+"Ravenous"
+],
+"addons": [
+"Chicken Head",
+"Mysterious Elixir"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"ambush",
+"scourge",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 204,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Grim Embrace",
+"Silent Shadow",
+"No Way Out",
+"Remember Me"
+],
+"addons": [
+"Lorenza's Remains",
+"Spattered Handkerchief"
+],
+"tags": [
+"endgame",
+"obsession",
+"slowdown",
+"ambush"
+]
+},
+{
+"rank": 253,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Grim Embrace",
+"Dissolution",
+"Leverage"
+],
+"addons": [
+"Shredded Gown",
+"Lorenza's Remains"
+],
+"tags": [
+"slowdown",
+"anti_loop",
+"anti_heal",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 307,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: The Third Seal",
+"Hex: Undying",
+"Coup de Grâce",
+"Unrelenting"
+],
+"addons": [
+"Lorenza's Remains",
+"Wriggling Parasite"
+],
+"tags": [
+"chase",
+"hex",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 472,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Whispers",
+"Eruption",
+"Nowhere to Hide",
+"Dissolution"
+],
+"addons": [
+"Lorenza's Remains",
+"Chicken Head"
+],
+"tags": [
+"tracking",
+"anti_loop",
+"slowdown",
+"snowball"
+]
+},
+{
+"rank": 490,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Hex: Ruin",
+"Hex: Thrill of the Hunt",
+"Hex: Undying",
+"Hex: Hive Mind"
+],
+"addons": [
+"Chicken Head",
+"Lorenza's Remains"
+],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"high_risk"
+]
+},
+{
+"rank": 935,
+"category": "",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Coulrophobia",
+"Forced Hesitation",
+"A Nurse's Calling"
+],
+"addons": [
+"Chicken Head",
+"Lorenza's Remains"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"snowball",
+"chase",
+"slugging"
+]
+}
+],
+"The Xenomorph": [
+{
+"rank": 61,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Superior Anatomy",
+"Fire Up",
+"Forever Entwined",
+"Bamboozle"
+],
+"addons": [
+"Self-Destruct Bolt",
+"Emergency Helmet"
+],
+"tags": [
+"chase",
+"anti_loop",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 335,
+"category": "",
+"likes": 1,
+"perks": [
+"Brutal Strength",
+"Enduring",
+"Hubris",
+"Spirit Fury"
+],
+"addons": [
+"Acidic Blood",
+"Emergency Helmet"
+],
+"tags": [
+"chase",
+"anti_loop",
+"exposed"
+]
+},
+{
+"rank": 395,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Friends 'til the End",
+"Rapid Brutality",
+"Scourge Hook: Floods of Rage"
+],
+"addons": [],
+"tags": [
+"tracking",
+"chase",
+"snowball",
+"scourge",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 502,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Rapid Brutality",
+"Play with Your Food",
+"Alien Instinct",
+"Hex: Plaything"
+],
+"addons": [
+"Parker's Headband",
+"Emergency Helmet"
+],
+"tags": [
+"chase",
+"ambush",
+"tracking",
+"hex",
+"obsession"
+]
+},
+{
+"rank": 552,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Deadlock",
+"Dead Man's Switch",
+"Surge"
+],
+"addons": [
+"Cat Carrier",
+"Emergency Helmet"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 575,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: No One Escapes Death",
+"Blood Warden",
+"Fire Up",
+"Haywire"
+],
+"addons": [
+"Ripley's Watch",
+"Self-Destruct Bolt"
+],
+"tags": [
+"endgame",
+"chase",
+"anti_loop",
+"hex",
+"exposed"
+]
+},
+{
+"rank": 602,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Thrill of the Hunt",
+"Hex: Devour Hope",
+"Hex: Haunted Ground"
+],
+"addons": [
+"Harpoon Gun",
+"Emergency Helmet"
+],
+"tags": [
+"hex",
+"high_risk",
+"exposed",
+"slowdown"
+]
+},
+{
+"rank": 795,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Overwhelming Presence",
+"Languid Touch",
+"Mindbreaker",
+"Lethal Pursuer"
+],
+"addons": [
+"Moulted Skin",
+"Self-Destruct Bolt"
+],
+"tags": [
+"anti_exhaustion",
+"tracking",
+"anti_item"
+]
+},
+{
+"rank": 837,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Unforeseen",
+"Dark Devotion",
+"Trail of Torment"
+],
+"addons": [
+"Cat Carrier",
+"Ripley's Watch"
+],
+"tags": [
+"ambush",
+"terror_radius",
+"tracking",
+"obsession"
+]
+},
+{
+"rank": 1233,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Unrelenting",
+"Superior Anatomy",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Self-Destruct Bolt",
+"Harpoon Gun"
+],
+"tags": [
+"chase",
+"anti_loop",
+"scourge",
+"basement"
+]
+},
+{
+"rank": 1290,
+"category": "",
+"likes": 0,
+"perks": [
+"Knock Out",
+"Beast of Prey",
+"Darkness Revealed",
+"Pop Goes the Weasel"
+],
+"addons": [],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"ambush",
+"lockers"
+]
+}
+],
+"The Dark Lord": [
+{
+"rank": 72,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Surge",
+"Unforeseen",
+"Merciless Storm",
+"Silent Shadow"
+],
+"addons": [
+"Cube of Zoe",
+"Alucard's Shield"
+],
+"tags": [
+"slowdown",
+"ambush",
+"snowball",
+"terror_radius"
+]
+},
+{
+"rank": 244,
+"category": "beginner",
+"likes": 1,
+"perks": [
+"Bamboozle",
+"Turn Back the Clock",
+"Scourge Hook: Pain Resonance",
+"Dead Man's Switch"
+],
+"addons": [
+"Warg's Fang",
+"Sunglasses"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"scourge"
+]
+},
+{
+"rank": 275,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Tinkerer",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock"
+],
+"addons": [
+"Force of Echo",
+"Blood-Filled Goblet"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"scourge"
+]
+},
+{
+"rank": 293,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Fire Up",
+"A Nurse's Calling",
+"Pop Goes the Weasel",
+"Infectious Fright"
+],
+"addons": [
+"Sunglasses"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop",
+"slowdown",
+"anti_heal",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 773,
+"category": "",
+"likes": 0,
+"perks": [
+"Brutal Strength",
+"Enduring",
+"Rampage",
+"Hex: Scared to Death"
+],
+"addons": [
+"Clock Tower Gear"
+],
+"tags": [
+"anti_loop",
+"chase",
+"tracking",
+"hex"
+]
+},
+{
+"rank": 1127,
+"category": "",
+"likes": 0,
+"perks": [
+"Turn Back the Clock",
+"Languid Touch",
+"Scourge Hook: Pain Resonance",
+"Undone"
+],
+"addons": [
+"Warg's Fang",
+"Blood-Filled Goblet"
+],
+"tags": [
+"slowdown",
+"scourge",
+"anti_exhaustion"
+]
+},
+{
+"rank": 1169,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Turn Back the Clock",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Winged Boots",
+"Lapis Lazuli"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 1474,
+"category": "fun",
+"likes": 0,
+"perks": [
+"No Way Out",
+"None Are Free",
+"Rancor",
+"Terminus"
+],
+"addons": [
+"Alucard's Shield",
+"Cube of Zoe"
+],
+"tags": [
+"endgame",
+"anti_loop",
+"tracking",
+"anti_heal",
+"obsession"
+]
+}
+],
+"The Oni": [
+{
+"rank": 74,
+"category": "competitive",
+"likes": 2,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Corrupt Intervention",
+"Eruption",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Akito's Crutch",
+"Splintered Hull"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 78,
+"category": "",
+"likes": 0,
+"perks": [
+"Thanatophobia",
+"A Nurse's Calling",
+"Hex: Ruin",
+"Hex: Undying"
+],
+"addons": [
+"Renjiro's Bloody Glove",
+"Splintered Hull"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"anti_heal",
+"high_risk"
+]
+},
+{
+"rank": 88,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Eruption",
+"Brutal Strength"
+],
+"addons": [
+"Akito's Crutch",
+"Splintered Hull"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 127,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Sloppy Butcher",
+"Blood Echo",
+"Scourge Hook: Gift of Pain",
+"Thanatophobia"
+],
+"addons": [
+"Wooden Oni Mask",
+"Splintered Hull"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"tracking",
+"scourge",
+"anti_exhaustion"
+]
+},
+{
+"rank": 262,
+"category": "",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Infectious Fright",
+"Scourge Hook: Pain Resonance",
+"Sloppy Butcher"
+],
+"addons": [
+"Lion Fang",
+"Splintered Hull"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"scourge",
+"slugging"
+]
+},
+{
+"rank": 357,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Hex: No One Escapes Death",
+"Agitation",
+"Rapid Brutality",
+"Shadowborn"
+],
+"addons": [
+"Akito's Crutch",
+"Kanai-Anzen Talisman"
+],
+"tags": [
+"chase",
+"hex",
+"endgame",
+"basement",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 518,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Deerstalker",
+"Deadlock",
+"Corrupt Intervention",
+"Unforeseen"
+],
+"addons": [
+"Splintered Hull",
+"Lion Fang"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"terror_radius"
+]
+},
+{
+"rank": 631,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Agitation",
+"Barbecue & Chilli",
+"Hex: Plaything"
+],
+"addons": [
+"Renjiro's Bloody Glove",
+"Splintered Hull"
+],
+"tags": [
+"tracking",
+"hex",
+"ambush",
+"snowball",
+"basement",
+"terror_radius",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 982,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Game Afoot",
+"Dark Devotion",
+"Septic Touch",
+"Deathbound"
+],
+"addons": [
+"Renjiro's Bloody Glove",
+"Splintered Hull"
+],
+"tags": [
+"anti_heal",
+"obsession",
+"chase",
+"anti_loop",
+"tracking",
+"ambush",
+"terror_radius",
+"anti_exhaustion"
+]
+},
+{
+"rank": 1322,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Hangman's Trick",
+"Spies from the Shadows",
+"Play with Your Food",
+"Brutal Strength"
+],
+"addons": [
+"Akito's Crutch",
+"Splintered Hull"
+],
+"tags": [
+"chase",
+"tracking",
+"anti_loop",
+"scourge",
+"anti_rescue",
+"obsession"
+]
+}
+],
+"The Lich": [
+{
+"rank": 102,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Hive Mind",
+"Silent Shadow",
+"Friends 'til the End",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Bag of Holding",
+"Dragontooth Dagger"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"ambush",
+"snowball",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 132,
+"category": "fun",
+"likes": 2,
+"perks": [
+"Barbecue & Chilli",
+"Weave Attunement",
+"Franklin's Demise",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"Ring of Spell Storing",
+"Raven's Feather"
+],
+"tags": [
+"tracking",
+"anti_item",
+"ambush",
+"scourge",
+"basement"
+]
+},
+{
+"rank": 315,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Scourge Hook: Floods of Rage",
+"Scourge Hook: Gift of Pain",
+"Iron Maiden",
+"Make Your Choice"
+],
+"addons": [
+"Iridescent Book of Vile Darkness",
+"Dragontooth Dagger"
+],
+"tags": [
+"tracking",
+"scourge",
+"exposed",
+"slowdown",
+"anti_heal",
+"lockers"
+]
+},
+{
+"rank": 385,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"No Way Out",
+"Call of Brine",
+"Grim Embrace"
+],
+"addons": [
+"Vorpal Sword",
+"Dragontooth Dagger"
+],
+"tags": [
+"slowdown",
+"tracking",
+"endgame",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 397,
+"category": "",
+"likes": 0,
+"perks": [
+"Eruption",
+"Scourge Hook: Pain Resonance",
+"Nowhere to Hide",
+"Bamboozle"
+],
+"addons": [
+"Pearl of Power",
+"Raven's Feather"
+],
+"tags": [
+"slowdown",
+"tracking",
+"chase",
+"anti_loop",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 408,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Pentimento",
+"Hex: Ruin",
+"Hex: Devour Hope",
+"Hex: Undying"
+],
+"addons": [
+"Ring of Spell Storing",
+"Pearl of Power"
+],
+"tags": [
+"hex",
+"slowdown",
+"high_risk",
+"tracking",
+"anti_heal",
+"exposed"
+]
+},
+{
+"rank": 880,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Turn Back the Clock",
+"Scourge Hook: Pain Resonance",
+"Rapid Brutality",
+"Dissolution"
+],
+"addons": [
+"Bag of Holding",
+"Staff of Withering"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"scourge"
+]
+},
+{
+"rank": 1007,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Pop Goes the Weasel",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Boots of Speed",
+"Raven's Feather"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 1342,
+"category": "",
+"likes": 0,
+"perks": [
+"THWACK!",
+"Forced Penance",
+"Eruption",
+"Batteries Included"
+],
+"addons": [
+"Iridescent Book of Vile Darkness",
+"Vorpal Sword"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop",
+"slowdown",
+"anti_heal",
+"snowball",
+"anti_rescue"
+]
+}
+],
+"The Onryō": [
+{
+"rank": 113,
+"category": "",
+"likes": 1,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Pop Goes the Weasel",
+"Hex: Ruin",
+"A Nurse's Calling"
+],
+"addons": [],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"anti_heal",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 124,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Lay Waste",
+"Call of Brine",
+"Pop Goes the Weasel"
+],
+"addons": [
+"Bloody Fingernails",
+"Reiko's Watch"
+],
+"tags": [
+"slowdown",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 323,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Pentimento",
+"Hex: Thrill of the Hunt",
+"Hex: Undying"
+],
+"addons": [
+"Remote Control",
+"Bloody Fingernails"
+],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"anti_heal",
+"high_risk"
+]
+},
+{
+"rank": 369,
+"category": "advanced",
+"likes": 1,
+"perks": [
+"Hex: Blood Favour",
+"Hex: Face the Darkness",
+"Hex: Ruin",
+"Hex: Thrill of the Hunt"
+],
+"addons": [
+"Remote Control",
+"Bloody Fingernails"
+],
+"tags": [
+"hex",
+"anti_loop",
+"slowdown",
+"tracking",
+"high_risk"
+]
+},
+{
+"rank": 380,
+"category": "",
+"likes": 0,
+"perks": [
+"Friends 'til the End",
+"Call of Brine",
+"Nowhere to Hide",
+"Unrelenting"
+],
+"addons": [
+"Videotape Copy",
+"Ring Drawing"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown",
+"snowball",
+"exposed",
+"obsession"
+]
+},
+{
+"rank": 386,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Rapid Brutality",
+"Machine Learning",
+"Batteries Included"
+],
+"addons": [
+"Distorted Photo",
+"VCR"
+],
+"tags": [
+"chase",
+"ambush",
+"obsession"
+]
+},
+{
+"rank": 566,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Corrupt Intervention",
+"Surge",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 907,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Call of Brine",
+"Overcharge",
+"Surge",
+"Nowhere to Hide"
+],
+"addons": [
+"Tape Editing Deck",
+"Bloody Fingernails"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 1156,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Deathbound",
+"Oppression",
+"Forced Penance"
+],
+"addons": [
+"Bloody Fingernails",
+"Remote Control"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"tracking",
+"anti_rescue"
+]
+},
+{
+"rank": 1379,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"A Nurse's Calling",
+"Franklin's Demise",
+"Sloppy Butcher",
+"Bloodhound"
+],
+"addons": [
+"Bloody Fingernails",
+"Rickety Pinwheel"
+],
+"tags": [
+"tracking",
+"anti_heal",
+"anti_item"
+]
+}
+],
+"The Cannibal": [
+{
+"rank": 122,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Undone",
+"Iron Maiden",
+"Bamboozle"
+],
+"addons": [
+"The Beast's Marks",
+"Iridescent Flesh"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"scourge",
+"exposed",
+"lockers"
+]
+},
+{
+"rank": 123,
+"category": "",
+"likes": 0,
+"perks": [
+"Bamboozle",
+"Deadlock",
+"Enduring",
+"Spirit Fury"
+],
+"addons": [
+"Primer Bulb",
+"Homemade Muffler"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown"
+]
+},
+{
+"rank": 165,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Insidious",
+"Agitation",
+"Brutal Strength",
+"Bamboozle"
+],
+"addons": [
+"Iridescent Flesh",
+"The Beast's Marks"
+],
+"tags": [
+"chase",
+"anti_loop",
+"ambush",
+"basement",
+"terror_radius",
+"camping"
+]
+},
+{
+"rank": 190,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Bamboozle",
+"Infectious Fright",
+"Pop Goes the Weasel",
+"Nowhere to Hide"
+],
+"addons": [
+"Iridescent Flesh",
+"The Beast's Marks"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop",
+"slowdown",
+"snowball",
+"slugging"
+]
+},
+{
+"rank": 274,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Eruption",
+"Nowhere to Hide",
+"Fire Up",
+"Trail of Torment"
+],
+"addons": [
+"The Beast's Marks",
+"Chilli"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_loop",
+"slowdown",
+"ambush",
+"snowball"
+]
+},
+{
+"rank": 460,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Blood Warden",
+"No Way Out",
+"Remember Me",
+"Rancor"
+],
+"addons": [
+"Vegetable Oil",
+"Award-winning Chilli"
+],
+"tags": [
+"endgame",
+"obsession",
+"tracking"
+]
+},
+{
+"rank": 758,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Infectious Fright",
+"Forced Hesitation",
+"Bamboozle",
+"Hex: Crowd Control"
+],
+"addons": [
+"Iridescent Flesh",
+"The Beast's Marks"
+],
+"tags": [
+"chase",
+"anti_loop",
+"snowball",
+"tracking",
+"hex",
+"slugging"
+]
+},
+{
+"rank": 760,
+"category": "",
+"likes": 0,
+"perks": [
+"Septic Touch",
+"Distressing",
+"Dark Devotion",
+"Infectious Fright"
+],
+"addons": [
+"The Beast's Marks",
+"Iridescent Flesh"
+],
+"tags": [
+"terror_radius",
+"tracking",
+"anti_heal",
+"ambush",
+"snowball",
+"slugging",
+"anti_exhaustion",
+"obsession"
+]
+},
+{
+"rank": 1051,
+"category": "",
+"likes": 0,
+"perks": [
+"Awakened Awareness",
+"Starstruck",
+"Agitation",
+"Distressing"
+],
+"addons": [],
+"tags": [
+"terror_radius",
+"anti_rescue",
+"tracking",
+"basement",
+"exposed"
+]
+},
+{
+"rank": 1463,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Hex: Ruin",
+"Forced Hesitation",
+"Infectious Fright"
+],
+"addons": [
+"The Beast's Marks",
+"Primer Bulb"
+],
+"tags": [
+"tracking",
+"snowball",
+"chase",
+"slowdown",
+"hex",
+"slugging",
+"high_risk"
+]
+},
+{
+"rank": 1524,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Human Greed",
+"Hoarder",
+"Territorial Imperative",
+"Scourge Hook: Monstrous Shrine"
+],
+"addons": [
+"The Grease",
+"Spark Plug"
+],
+"tags": [
+"tracking",
+"basement",
+"anti_item",
+"scourge"
+]
+}
+],
+"The Twins": [
+{
+"rank": 139,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Eruption",
+"Lay Waste",
+"Forced Penance"
+],
+"addons": [
+"Forest Stew",
+"Toy Sword"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"anti_rescue"
+]
+},
+{
+"rank": 287,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Deadlock",
+"Scourge Hook: Pain Resonance",
+"Grim Embrace"
+],
+"addons": [
+"Toy Sword",
+"Madeleine's Scarf"
+],
+"tags": [
+"slowdown",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 555,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Undying",
+"Forced Penance",
+"Forced Hesitation"
+],
+"addons": [
+"Forest Stew",
+"Toy Sword"
+],
+"tags": [
+"hex",
+"chase",
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"anti_rescue",
+"high_risk"
+]
+},
+{
+"rank": 701,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Eruption",
+"Scourge Hook: Pain Resonance",
+"Agitation"
+],
+"addons": [
+"Forest Stew",
+"Madeleine's Scarf"
+],
+"tags": [
+"slowdown",
+"tracking",
+"snowball",
+"scourge",
+"basement",
+"terror_radius"
+]
+},
+{
+"rank": 806,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Undying",
+"Hex: Pentimento",
+"Dominance"
+],
+"addons": [
+"Silencing Cloth",
+"Forest Stew"
+],
+"tags": [
+"hex",
+"slowdown",
+"tracking",
+"anti_heal",
+"anti_item",
+"high_risk"
+]
+},
+{
+"rank": 988,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Gift of Pain",
+"Hex: Ruin",
+"Hex: The Third Seal",
+"Thanatophobia"
+],
+"addons": [
+"Toy Sword",
+"Spinning Top"
+],
+"tags": [
+"slowdown",
+"hex",
+"anti_heal",
+"ambush",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 1067,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hex: Blood Favour",
+"Blood Warden",
+"Cruel Limits",
+"Dissolution"
+],
+"addons": [
+"Sewer Sludge",
+"Tiny Fingernail"
+],
+"tags": [
+"anti_loop",
+"hex",
+"endgame",
+"zoning"
+]
+},
+{
+"rank": 1204,
+"category": "",
+"likes": 0,
+"perks": [
+"Knock Out",
+"Mindbreaker",
+"Sloppy Butcher",
+"Surge"
+],
+"addons": [
+"Silencing Cloth",
+"Rusted Needle"
+],
+"tags": [
+"chase",
+"anti_loop",
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"anti_exhaustion"
+]
+},
+{
+"rank": 1259,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Corrupt Intervention",
+"Hex: Ruin",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Forest Stew",
+"Toy Sword"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"snowball",
+"scourge",
+"high_risk"
+]
+},
+{
+"rank": 1526,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Dragon's Grip",
+"Insidious",
+"Nowhere to Hide",
+"Overcharge"
+],
+"addons": [
+"Bloody Black Hood",
+"Toy Sword"
+],
+"tags": [
+"tracking",
+"slowdown",
+"ambush",
+"exposed",
+"camping"
+]
+}
+],
+"The Demogorgon": [
+{
+"rank": 177,
+"category": "",
+"likes": 1,
+"perks": [
+"Agitation",
+"Forever Entwined",
+"Grim Embrace",
+"Surge"
+],
+"addons": [
+"Rat Liver",
+"Black Heart"
+],
+"tags": [
+"slowdown",
+"snowball",
+"basement",
+"terror_radius",
+"slugging",
+"obsession"
+]
+},
+{
+"rank": 184,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Save the Best for Last",
+"Rapid Brutality",
+"Scourge Hook: Pain Resonance",
+"Batteries Included"
+],
+"addons": [
+"Mews' Guts",
+"Barb's Glasses"
+],
+"tags": [
+"chase",
+"slowdown",
+"scourge",
+"obsession"
+]
+},
+{
+"rank": 295,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Lay Waste",
+"Mindbreaker",
+"Rapid Brutality",
+"Save the Best for Last"
+],
+"addons": [
+"Leprose Lichen",
+"Barb's Glasses"
+],
+"tags": [
+"chase",
+"slowdown",
+"anti_exhaustion",
+"obsession"
+]
+},
+{
+"rank": 306,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Spirit Fury",
+"Hubris",
+"Enduring",
+"Discordance"
+],
+"addons": [
+"Barb's Glasses",
+"Black Heart"
+],
+"tags": [
+"chase",
+"anti_loop",
+"tracking",
+"exposed"
+]
+},
+{
+"rank": 569,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Lightborn",
+"Surge",
+"Oppression",
+"Coup de Grâce"
+],
+"addons": [
+"Red Moss",
+"Brass Case Lighter"
+],
+"tags": [
+"slowdown",
+"chase",
+"tracking",
+"snowball",
+"anti_item"
+]
+},
+{
+"rank": 627,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Undying",
+"Coup de Grâce",
+"Corrupt Intervention"
+],
+"addons": [
+"Black Heart",
+"Barb's Glasses"
+],
+"tags": [
+"hex",
+"chase",
+"slowdown",
+"tracking",
+"exposed",
+"high_risk"
+]
+},
+{
+"rank": 848,
+"category": "",
+"likes": 0,
+"perks": [
+"Agitation",
+"Save the Best for Last",
+"Starstruck",
+"Ravenous"
+],
+"addons": [],
+"tags": [
+"exposed",
+"chase",
+"tracking",
+"basement",
+"terror_radius",
+"anti_rescue",
+"obsession"
+]
+},
+{
+"rank": 900,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Floods of Rage",
+"Surge",
+"Hex: Plaything",
+"Hex: Pentimento"
+],
+"addons": [
+"Red Moss",
+"Leprose Lichen"
+],
+"tags": [
+"slowdown",
+"hex",
+"tracking",
+"anti_heal",
+"ambush",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 942,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Cruel Limits",
+"Hex: Devour Hope",
+"Languid Touch",
+"Spies from the Shadows"
+],
+"addons": [
+"Leprose Lichen",
+"Red Moss"
+],
+"tags": [
+"anti_loop",
+"tracking",
+"hex",
+"zoning",
+"exposed",
+"anti_exhaustion",
+"high_risk"
+]
+}
+],
+"The Houndmaster": [
+{
+"rank": 179,
+"category": "",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Rapid Brutality",
+"Machine Learning",
+"Save the Best for Last"
+],
+"addons": [
+"Iridescent Wheel Handle",
+"Spyglass"
+],
+"tags": [
+"chase",
+"tracking",
+"ambush",
+"obsession"
+]
+},
+{
+"rank": 217,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Hoarder",
+"Franklin's Demise",
+"Sloppy Butcher",
+"Help Wanted"
+],
+"addons": [
+"Gunpowder Tin",
+"Unfinished Map"
+],
+"tags": [
+"tracking",
+"anti_item",
+"chase",
+"anti_heal"
+]
+},
+{
+"rank": 332,
+"category": "",
+"likes": 0,
+"perks": [
+"Brutal Strength",
+"Corrupt Intervention",
+"Scourge Hook: Pain Resonance",
+"Barbecue & Chilli"
+],
+"addons": [
+"Gunpowder Tin",
+"Torn Novel"
+],
+"tags": [
+"slowdown",
+"chase",
+"anti_loop",
+"tracking",
+"scourge"
+]
+},
+{
+"rank": 930,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Starstruck",
+"Pop Goes the Weasel",
+"Machine Learning"
+],
+"addons": [
+"Iridescent Wheel Handle",
+"Spiked Collar"
+],
+"tags": [
+"chase",
+"slowdown",
+"ambush",
+"basement",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 938,
+"category": "",
+"likes": 0,
+"perks": [
+"Scourge Hook: Jagged Compass",
+"Scourge Hook: Pain Resonance",
+"Turn Back the Clock",
+"Surge"
+],
+"addons": [],
+"tags": [
+"slowdown",
+"scourge",
+"tracking",
+"snowball"
+]
+},
+{
+"rank": 1036,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Batteries Included",
+"Terminus",
+"No Way Out",
+"Remember Me"
+],
+"addons": [
+"Smoked Snapper",
+"Waterskin"
+],
+"tags": [
+"endgame",
+"chase",
+"anti_heal",
+"obsession"
+]
+},
+{
+"rank": 1257,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Barbecue & Chilli",
+"Lethal Pursuer",
+"Eruption",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Spiked Collar",
+"Spyglass"
+],
+"tags": [
+"tracking",
+"slowdown",
+"snowball",
+"scourge"
+]
+},
+{
+"rank": 1448,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Lethal Pursuer",
+"Nowhere to Hide",
+"I'm All Ears",
+"Deadlock"
+],
+"addons": [
+"Ship Figurehead",
+"Smoked Snapper"
+],
+"tags": [
+"tracking",
+"chase",
+"slowdown"
+]
+}
+],
+"The Cenobite": [
+{
+"rank": 205,
+"category": "fun",
+"likes": 1,
+"perks": [
+"Secret Project",
+"Dead Man's Switch",
+"Thrilling Tremors",
+"Deadlock"
+],
+"addons": [
+"Chatterer's Tooth",
+"Torture Pillar"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush"
+]
+},
+{
+"rank": 225,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Sloppy Butcher",
+"Leverage",
+"Scourge Hook: Gift of Pain",
+"Scourge Hook: Pain Resonance"
+],
+"addons": [
+"Impaling Wire",
+"Original Pain"
+],
+"tags": [
+"anti_heal",
+"slowdown",
+"scourge",
+"tracking"
+]
+},
+{
+"rank": 434,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Thrilling Tremors",
+"Hex: Plaything",
+"Dead Man's Switch",
+"Secret Project"
+],
+"addons": [
+"Chatterer's Tooth",
+"Impaling Wire"
+],
+"tags": [
+"slowdown",
+"ambush",
+"tracking",
+"hex"
+]
+},
+{
+"rank": 664,
+"category": "",
+"likes": 0,
+"perks": [
+"Overwhelming Presence",
+"Mindbreaker",
+"Languid Touch",
+"Hex: Ruin"
+],
+"addons": [
+"Iridescent Lament Configuration",
+"Slice of Frank"
+],
+"tags": [
+"anti_exhaustion",
+"slowdown",
+"tracking",
+"hex",
+"anti_item",
+"high_risk"
+]
+},
+{
+"rank": 807,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Fire Up",
+"Forever Entwined",
+"Enduring",
+"Save the Best for Last"
+],
+"addons": [
+"Greasy Black Lens",
+"Impaling Wire"
+],
+"tags": [
+"chase",
+"anti_loop",
+"snowball",
+"slugging",
+"obsession"
+]
+},
+{
+"rank": 859,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Blood Favour",
+"Hex: Pentimento",
+"Hex: Ruin"
+],
+"addons": [
+"Engineer's Fang",
+"Original Pain"
+],
+"tags": [
+"hex",
+"slowdown",
+"high_risk",
+"anti_loop",
+"anti_heal",
+"exposed"
+]
+},
+{
+"rank": 1293,
+"category": "",
+"likes": 0,
+"perks": [
+"No Way Out",
+"Hex: Devour Hope",
+"Rancor",
+"Blood Warden"
+],
+"addons": [
+"Iridescent Lament Configuration",
+"Engineer's Fang"
+],
+"tags": [
+"endgame",
+"tracking",
+"hex",
+"exposed",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 1480,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Hex: Ruin",
+"Hex: Undying",
+"Scourge Hook: Gift of Pain",
+"Sloppy Butcher"
+],
+"addons": [
+"Impaling Wire",
+"Larry's Remains"
+],
+"tags": [
+"slowdown",
+"tracking",
+"hex",
+"anti_heal",
+"scourge",
+"high_risk"
+]
+}
+],
+"The Hag": [
+{
+"rank": 263,
+"category": "competitive",
+"likes": 0,
+"perks": [
+"Deadlock",
+"Monitor & Abuse",
+"Scourge Hook: Pain Resonance",
+"Make Your Choice"
+],
+"addons": [
+"Swamp Orchid Necklet",
+"Dried Cicada"
+],
+"tags": [
+"slowdown",
+"tracking",
+"ambush",
+"scourge",
+"terror_radius",
+"exposed"
+]
+},
+{
+"rank": 272,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Ravenous",
+"Iron Grasp",
+"Mad Grit"
+],
+"addons": [
+"Waterlogged Shoe",
+"Grandma's Heart"
+],
+"tags": [
+"basement",
+"tracking",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 365,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Play with Your Food",
+"Save the Best for Last",
+"Rapid Brutality",
+"Machine Learning"
+],
+"addons": [
+"Waterlogged Shoe",
+"Scarred Hand"
+],
+"tags": [
+"chase",
+"obsession",
+"ambush"
+]
+},
+{
+"rank": 373,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Scourge Hook: Pain Resonance",
+"Undone",
+"Corrupt Intervention",
+"Sloppy Butcher"
+],
+"addons": [
+"Rusty Shackles",
+"Swamp Orchid Necklet"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"scourge"
+]
+},
+{
+"rank": 406,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Agitation",
+"Starstruck",
+"Sloppy Butcher",
+"Surge"
+],
+"addons": [
+"Dried Cicada",
+"Rusty Shackles"
+],
+"tags": [
+"slowdown",
+"tracking",
+"anti_heal",
+"snowball",
+"basement",
+"terror_radius",
+"exposed",
+"anti_rescue"
+]
+},
+{
+"rank": 573,
+"category": "",
+"likes": 0,
+"perks": [
+"Hex: Devour Hope",
+"Hex: Pentimento",
+"Hex: Plaything",
+"Hex: Wretched Fate"
+],
+"addons": [
+"Rusty Shackles",
+"Mint Rag"
+],
+"tags": [
+"hex",
+"slowdown",
+"anti_heal",
+"ambush",
+"exposed",
+"high_risk",
+"obsession"
+]
+},
+{
+"rank": 586,
+"category": "advanced",
+"likes": 0,
+"perks": [
+"Unrelenting",
+"Bamboozle",
+"Rapid Brutality",
+"Save the Best for Last"
+],
+"addons": [
+"Waterlogged Shoe",
+"Scarred Hand"
+],
+"tags": [
+"chase",
+"anti_loop",
+"obsession"
+]
+},
+{
+"rank": 963,
+"category": "beginner",
+"likes": 0,
+"perks": [
+"Agitation",
+"Franklin's Demise",
+"Unrelenting",
+"Sloppy Butcher"
+],
+"addons": [
+"Dried Cicada",
+"Swamp Orchid Necklet"
+],
+"tags": [
+"tracking",
+"chase",
+"anti_heal",
+"basement",
+"terror_radius",
+"anti_item"
+]
+},
+{
+"rank": 1015,
+"category": "fun",
+"likes": 0,
+"perks": [
+"Celestial Witness",
+"Nemesis",
+"Rancor",
+"No Way Out"
+],
+"addons": [
+"Mint Rag",
+"Rusty Shackles"
+],
+"tags": [
+"tracking",
+"obsession",
+"endgame",
+"ambush"
+]
+}
+]
+}
+}

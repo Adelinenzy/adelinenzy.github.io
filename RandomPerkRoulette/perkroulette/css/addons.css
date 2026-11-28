@@ -1,0 +1,105 @@
+/* Add-ons sous les perks (streaming-mode embed) */
+body#streaming-mode-embed .build-wrapper {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto 25px;
+    height: fit-content;
+    width: calc(100% - 50px);
+}
+
+body#streaming-mode-embed .perks-hgrid {
+    position: static;
+    margin: 0;
+    width: 100%;
+    height: auto;
+}
+
+/* --- Add-ons (2 sous les perks) --- */
+body#streaming-mode-embed .addons-hgrid {
+    display: flex;
+    flex-direction: row;
+    margin-top: 2.5vw;
+    width: 100%;
+}
+
+.addon_wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 49%;
+    padding-right: 2%;
+}
+
+.addon_wrapper:last-of-type {
+    padding-right: 0;
+}
+
+.addon {
+    position: relative;
+    flex: 0 0 auto;
+    width: 11vw;
+    height: 11vw;
+    margin-right: 1.5vw;
+    border: 0.25vw solid var(--rarity-light);
+    background: radial-gradient(circle at 50% 40%, var(--rarity-light) 0%, var(--rarity-dark) 75%);
+    box-shadow: 0 0.6vw 0 rgba(0, 0, 0, 0.25), inset 0 0 1.5vw rgba(0, 0, 0, 0.6);
+    box-sizing: border-box;
+}
+
+.addon_icon {
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.addon.rarity-common    { --rarity-light: #8a6a44; --rarity-dark: #3a2a18; }
+.addon.rarity-uncommon  { --rarity-light: #c9b23a; --rarity-dark: #4d4210; }
+.addon.rarity-rare      { --rarity-light: #3f9a3a; --rarity-dark: #123d14; }
+.addon.rarity-very-rare { --rarity-light: #8f3fc4; --rarity-dark: #331247; }
+.addon.rarity-visceral  { --rarity-light: #c41e3a; --rarity-dark: #4a0712; }
+.addon.rarity-event     { --rarity-light: #e08a2b; --rarity-dark: #54300a; }
+
+.addon-info {
+    min-width: 0;
+}
+
+body#streaming-mode-embed .addon_name {
+    position: static;
+    margin: 0;
+    font-size: 2.2vw;
+    line-height: 2.3vw;
+}
+
+body#streaming-mode-embed .addon_owner {
+    margin-top: 0.8vw;
+    margin-bottom: 0;
+    font-size: 1.3vw;
+    line-height: 1.4vw;
+}
+
+/* --- Cases "au choix" (build demandé incomplet) : "?" transparent --- */
+.perk_icon.perk_unknown,
+.addon_icon.addon_unknown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.perk_icon.perk_unknown::after,
+.addon_icon.addon_unknown::after {
+    content: "?";
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.45);
+    text-shadow: 0 0 1vw rgba(0, 0, 0, 0.6);
+    line-height: 1;
+}
+
+body#streaming-mode-embed .perk_icon.perk_unknown::after { font-size: 11vw; }
+body#streaming-mode-embed .addon_icon.addon_unknown::after { font-size: 7vw; }
+
+.addon.rarity-unknown { --rarity-light: #6b6b6b; --rarity-dark: #2a2a2a; opacity: 0.8; }

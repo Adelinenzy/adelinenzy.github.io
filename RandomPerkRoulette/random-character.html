@@ -127,6 +127,108 @@
       'Yui Kimura','Yun Jin Lee','Zarina Kassir'
     ];
 
+    // Portraits officiels (deadbydaylight.com/game/characters), 484x484. Absents du site : Cenobite, Good Guy,
+    // Shape, Laurie Strode -> image locale / wiki. Si le site officiel ne répond pas, on retombe aussi sur l'ancienne image.
+    const OFFICIAL = 'https://deadbydaylight.com/static/';
+    const OFFICIAL_PORTRAITS = {
+      "The Animatronic": "6c4d4d4de98861fce493604e49a067cf/288b3/K40_The_Animatronic_507b43cfae.webp",
+      "The Artist": "b4dfece2c86d9cae0fd8e33d199512a2/288b3/K26_The_Artist_8e717d84eb.webp",
+      "The Blight": "343ecbc36c596ed5ced7eb2a9c5018a7/288b3/K21_The_Blight_b7dff751a9.webp",
+      "The Cannibal": "4ee39dcc7a2ee49e3ee1a89590a7e17d/288b3/K09_The_Cannibal_6997cf6e40.webp",
+      "The Clown": "1e4af888f4ff6d1d87b795452e434ff7/288b3/K12_The_Clown_53a64221fd.webp",
+      "The Deathslinger": "554baa9a63be582c9aba5734fd11aaba/288b3/K19_The_Deathslinger_671b0b5664.webp",
+      "The Demogorgon": "674f0c8792fa73c68bd6a23c9ac24f55/288b3/K17_The_Demogorgon_90e0dfed89.webp",
+      "The Doctor": "e9603571822d55c2c21b24b3e6320d70/288b3/K07_The_Doctor_c67b86b84a.webp",
+      "The Dracula": "938425aa4cf0784f861a3fe62e0f0053/288b3/K37_The_Dark_Lord_fb2d40500f.webp",
+      "The Dredge": "06e8a9c24a406d144bf9210b71d3a2ad/288b3/K28_The_Dredge_597e4f007c.webp",
+      "The Executioner": "27b3c7a8592a8f6d25393b793c91887e/288b3/K20_The_Executioner_1e712e1cf2.webp",
+      "The First": "d18317d8ae74ddead1aadc251b9c2321/288b3/K42_The_First_5829ee8f62.webp",
+      "The Ghost Face": "f1ff67c94f3fdeeca693c88593772ff1/288b3/K16_The_Ghostface_979facf1dc.webp",
+      "The Ghoul": "eb546e983eba69a43b508fe23730527b/288b3/K39_The_Ghoul_e2d9135332.webp",
+      "The Hag": "b6aaaad213b6ec0a1a25a46ddba14042/288b3/K05_The_Hag_11de4c0235.webp",
+      "The Hillbilly": "384f23b2f1310389de2ccd7032ad26c1/288b3/K03_The_Hillbilly_2f1d5b9c43.webp",
+      "The Houndmaster": "ae9dc740c16cf5be6bb1b9873c272edf/288b3/K38_The_Houndmaster_f55452d871.webp",
+      "The Huntress": "4a1c2b82bd1fc8ea9e477d0edf6ea868/288b3/K08_The_Huntress_28b701878e.webp",
+      "The Judgment": "b80cb90e9e87396932a72f2190cf628d/288b3/K44_The_Judgment_2694c2ef34.webp",
+      "The Knight": "3b59d5b01539f3fb04c80141910796e6/288b3/K30_Theknight_8fa9cce2e3.webp",
+      "The Krasue": "e6473f01388fd0230e23a6ce58911a15/288b3/K41_The_Krasue_41888ad693.webp",
+      "The Legion": "4d1a4371ffcdc83ad9b9d61c44a65e87/288b3/K14_The_Legion_c3dfae2e6c.webp",
+      "The Lich": "c5afefbcc724242566f2cb26c06e76d7/288b3/K36_Vecna_90bc7fcfc2.webp",
+      "The Mastermind": "dabca77861cced9abd4e40ada1010f1d/288b3/K29_The_Master_Mind_5b210a3ff8.webp",
+      "The Nemesis": "9397449d3a184213bd413b609fcc2e12/288b3/K24_The_Nemesis_3867264015.webp",
+      "The Nightmare": "25e8c6651a49c70f775f64a8d34e5d3f/288b3/K10_The_Nightmare_131add6f1e.webp",
+      "The Nurse": "4154459aae4ab41d265025a9c0c8e662/288b3/K04_The_Nurse_2e0797f24f.webp",
+      "The Oni": "615b6e918e542ea4f4d16c1755bd45b5/288b3/K18_The_Oni_3f1362ab17.webp",
+      "The Onryo": "1b05742500b27e5c66303c291a793549/288b3/K27_The_Onryo_b36d9cbccd.webp",
+      "The Pig": "c1f4ab4e824d273a96c2e1030a803d7b/288b3/K11_The_Pig_7dc6302667.webp",
+      "The Plague": "6274ff92f84fe2b4d687d3f1f9aeb329/288b3/K15_The_Plague_65982ff0aa.webp",
+      "The Singularity": "4d8c023c786c0e24abb6dea38280be40/288b3/K32_The_Singularity_8e6f868ca4.webp",
+      "The Skull Merchant": "3b35bc8cf214facd51ccde54c5e26372/288b3/K31_The_Skull_Merchant_c4b2acd80b.webp",
+      "The Slasher": "576e6b9c086db0ac24a8996272483dc4/288b3/K43_The_Slasher_620b70c1fa.webp",
+      "The Spirit": "fa83b154d78427e05dc1adf3c72a5229/288b3/K13_The_Spirit_19fd1a1268.webp",
+      "The Terrifier": "78915f0988a037dd6f3fe50f2768161b/288b3/K45_The_Terrifier_e634912c89.webp",
+      "The Trapper": "5b485eca138bbdf31ad6abde61f94b17/288b3/K01_The_Trapper_bd1ca1a3dc.webp",
+      "The Trickster": "a8a8be2d7e75e6802566bd02ef2f545a/288b3/K23_The_Trickster_a939f1e8d1.webp",
+      "The Twins": "26950fb27a562e7813ae756f06661f89/288b3/K22_The_Twins_d5966e8f64.webp",
+      "The Unknown": "2e9f48309d8fe368ff380d42f366c3df/288b3/K35_The_Unknown_b2ef834889.webp",
+      "The Wraith": "7eceeb726307dbdc8da6016f0f08ad03/288b3/K02_The_Wraith_d67b566a99.webp",
+      "The Xenomorph": "b5e1dd47b22063d4bf0a79d76b1cc6f0/288b3/K33_The_Xenomorph_20e1743620.webp",
+      "Ace Visconti": "21f1b0e63acb3a4745c8a5ae28b91b7f/288b3/S07_Ace_Visconti_ecf7824523.webp",
+      "Ada Wong": "2c8d925e36a02eff83bc882bdf28ac06/288b3/S32_Ada_Wong_ae4a7a9ab1.webp",
+      "Adam Francis": "18b537d18e036454f1b5c18894d15d0d/288b3/S14_Adam_Francis_5fbf921d02.webp",
+      "Alan Wake": "effd6bc36c5c5623b7d5c18300555823/288b3/S40_Allan_Wake_a9661bc18e.webp",
+      "Ashley J Williams": "3a9de224bf17384613db5bca279cf67d/288b3/S17_Ashley_J_Williams_9b089cc348.webp",
+      "Aurora Stardotter": "4aecbc84cd5c0dfe2f527a99ec8aa40f/288b3/S54_Aurora_1433862688.webp",
+      "Cheryl Mason": "a723eeda404a04f31445b367417f3017/288b3/S22_Cheryl_Mason_a7329820f5.webp",
+      "Claudette Morel": "6f319eb7dc80e8f8832f3f736d5d0a6b/288b3/S03_Claudette_Morel_39a5e22d7c.webp",
+      "David King": "4d459c8cb2e2d8934e110b38eaa329b1/288b3/S10_David_King_21ec8c72c8.webp",
+      "Detective David Tapp": "b8bf76e7058dd99addaa2d18c5876668/288b3/S12_Detective_David_Tapp_f3feeda804.webp",
+      "Dustin Henderson": "8e08fd0c4d42849c6f0fcb101f349448/288b3/S50_Dustin_Henderson_7c919360c2.webp",
+      "Dwight Fairfield": "dec4b1ad3be8518fb60b3ad126eccd5d/288b3/S01_Dwight_Fairfield_faf6e30e4d.webp",
+      "Eleven": "e286f2c2bf4ea9d68e0a90148de03a9b/288b3/S51_Eleven_b635ee0ebb.webp",
+      "Ellen Ripley": "edbde113891b0bdb9437421b092f705e/288b3/S39_Ellen_Ripley_443456805d.webp",
+      "Elodie Rakoto": "5fd293058e1781d7f5d4004af5ed6894/288b3/S24_Elodie_Rakoto_f45db27b34.webp",
+      "Felix Richter": "7624b4af8b7a1204194cc91474e39605/288b3/S23_Felix_Richter_ddfba249f6.webp",
+      "Feng Min": "7e65d7ce55e187f21d0babbcc8c9ec71/288b3/S09_Feng_Min_1f4b67fce4.webp",
+      "Gabriel Soma": "ebbcfce1885fc62eb48c6219315e1b7d/288b3/S37_Gabriel_Soma_8fd8d20f7e.webp",
+      "Haddie Kaur": "9ac09bd59f0fbde64ac8fda9214d656f/288b3/S31_Haddie_Kaur_a13e98f944.webp",
+      "Jake Park": "d08fd68dc2927d578dbe0feebf96292b/288b3/S04_Jake_Park_58093f6b6d.webp",
+      "Jane Romero": "bc9b5fe40246f9a48499bfa39669151c/288b3/S16_Jane_Romero_f71528ac10.webp",
+      "Jeff Johansen": "1cd976cd6c4f6ba74f0ca167e2238420/288b3/S15_Jeff_Johansen_e2102dec55.webp",
+      "Jill Valentine": "f7a548a8aa5d8b82c4fe7f11fe089643/288b3/S26_Jill_Valentine_46d7c44d94.webp",
+      "Jonah Vasquez": "ba5df420cbb7bb6b9dff39efe5a2ec0b/288b3/S29_Jonah_Vasquez_64e666ce2b.webp",
+      "Kate Denson": "ae7b8e8296f5003d2df82c2d60b3809b/288b3/S13_Kate_Denson_87e129790a.webp",
+      "Kwon Tae-young": "c9b495de398bc82c6f8703fd21d6ba7c/288b3/S52_Kwon_Tae_Young_1_5f21f20785.webp",
+      "Lara Croft": "aec465064f247a69ad81f1699d47a2dc/288b3/S43_Lara_Croft_00469efbb3.webp",
+      "Leon S Kennedy": "ad84a4644512da6e8da5f948d276e286/288b3/S27_Leon_S_Kennedy_82ba2c58c4.webp",
+      "Meg Thomas": "fa4864174666f0f58a2468cf4be83bf7/288b3/S02_Meg_Thomas_81c3064711.webp",
+      "Michonne Grimes": "a15cb47690402c9ae3f26015cfaa2bac/288b3/S48_Michonne_Grimes_224a2a60b9.webp",
+      "Mikaela Reid": "e33a6b631ea0dabca073ed4272048a64/288b3/S28_Mikaela_Reid_27c819fd49.webp",
+      "Nancy Wheeler": "12fa4f5c0730be5c28c8c8109f0c3848/288b3/S19_Nancy_Wheeler_821427b90a.webp",
+      "Nea Karlsson": "128992464dabd3be402a3e6e96113cf6/288b3/S05_Nea_Karlsson_b8ffd2a8e2.webp",
+      "Nicolas Cage": "e12f61f8b9dec7b40508cbd9ee508d9d/288b3/S38_Nicolas_Cage_cdcb505534.webp",
+      "Orela Rose": "3ec39a6ea87fb1f2abc62145e4c13789/288b3/S46_Orela_Rose_dde5e1895f.webp",
+      "Quentin Smith": "3c63a72daedfa61a262efc9d5c526403/288b3/S11_Quentin_Smith_dd9fb56a97.webp",
+      "Rebecca Chambers": "ef65c525db2e84d6a184d998a0d82ec2/288b3/S33_Rebecca_Chambers_28a54e19d5.webp",
+      "Renato Lyra": "a6b880abe206275001a4a71fbec696d6/288b3/S36_Renato_Lyra_57d7806767.webp",
+      "Rick Grimes": "53cbb44ca87f630e024a6704597293b9/288b3/S47_Rick_Grimes_79c2fa66b4.webp",
+      "Sable Ward": "718a656c179f9bee247d9eeeed7b1910/288b3/S41_Sable_Ward_e1c0b1b44c.webp",
+      "Shane Wiigwaas": "6a7eeff582ebbde39f7a2b598eafb227/288b3/S53_Shane_Wiigwaas_1_70e8805779.webp",
+      "Sienna Shaw": "c42338696dc560400dce9e2065b4ff52/288b3/S55_Sienna_Shaw_d0b3f231bb.webp",
+      "Steve Harrington": "66055e1dd1df267f17082507094fed86/288b3/S18_Steve_Harrington_a3cc0f9545.webp",
+      "Taurie Cain": "209ddb6cab0206ef2a244b602d6373d2/288b3/S45_Taurie_Cain_06c598d6cd.webp",
+      "Thalita Lyra": "d8866921d31abcd339e3a80df9e0ab07/288b3/S35_Thalita_Lyra_6f875386a9.webp",
+      "The Troupe": "07c1c05afd2f5ac9f74a75edd9824c95/288b3/S42_The_Troupe_eca262a1f4.webp",
+      "Trevor Belmont": "8549df5eb9197f9c6f8b735d3d66a6d4/288b3/S44_Trevor_Belmont_ba63e0039f.webp",
+      "Vee Boonyasak": "4dda5934df8ff3a7dab80d0be84e4c13/288b3/S49_Vee_Boonyasak_22abc69c8e.webp",
+      "Vittorio Toscano": "6ab0dea2f96492e4ffd6bdd17d5228fd/288b3/S34_Vittorio_Toscano_8f1939cc98.webp",
+      "William Bill Overbeck": "a1492d007d8f23622aa2f7a5c578e28e/288b3/S08_William_Bill_Overbeck_1cf421b528.webp",
+      "Yoichi Asakawa": "5917b1de562f4ed715099ee15eb36b5f/288b3/S30_Yoichi_Asakawa_11a23c082a.webp",
+      "Yui Kimura": "9e050b2b7e0616318fe65fea15bac67f/288b3/S20_Yui_Kimura_4c4351d39a.webp",
+      "Yun Jin Lee": "6282bbadc904bea03842ece09bb9e3c2/288b3/S25_Yun_Jin_Lee_f5725c2cfd.webp",
+      "Zarina Kassir": "57033ced712c1050fe29145c644b6947/288b3/S21_Zarina_Kassir_f38cd9fd22.webp"
+    };
+
     // Portraits absents du dossier local : chargés depuis le wiki officiel DBD
     const WIKI = 'https://deadbydaylight.wiki.gg/images/';
     const REMOTE_PORTRAITS = {
@@ -190,11 +292,20 @@
       const name = document.getElementById('char-name');
 
       const file = LOCAL_FILE[picked] || picked;
-      const imgPath = REMOTE_PORTRAITS[picked]
+      const oldPath = REMOTE_PORTRAITS[picked]
         ? WIKI + REMOTE_PORTRAITS[picked]
         : (isKiller ? `randomchar/img/kill/${file}.png` : `randomchar/img/surv/${file}.png`);
 
-      portrait.style.backgroundImage = `url('${imgPath}')`;
+      // Portrait officiel en priorité ; s'il ne charge pas (site bloqué, image déplacée…), l'ancienne image
+      const officialPath = OFFICIAL_PORTRAITS[picked] ? OFFICIAL + OFFICIAL_PORTRAITS[picked] : null;
+      const show = p => { portrait.style.backgroundImage = `url('${p}')`; };
+      if (officialPath) {
+        const img = new Image();
+        img.onload = () => show(officialPath);
+        img.onerror = () => show(oldPath);
+        img.src = officialPath;
+        setTimeout(() => { if (!img.complete || !img.naturalWidth) show(oldPath); }, 4000);
+      } else show(oldPath);
       name.textContent = picked;
     }
 

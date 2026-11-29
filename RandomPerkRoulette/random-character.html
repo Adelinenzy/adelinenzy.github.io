@@ -78,6 +78,14 @@
       animation-delay: 0.2s;
     }
 
+    /* Rendu officiel détouré : pas de cadre ni de coins arrondis, juste une ombre qui suit la silhouette */
+    #portrait.render {
+      border-radius: 0;
+      box-shadow: none;
+      background-repeat: no-repeat;
+      filter: drop-shadow(0 0 14px rgba(0,0,0,0.9));
+    }
+
     @keyframes popIn {
       to {
         opacity: 1;
@@ -229,6 +237,107 @@
       "Zarina Kassir": "57033ced712c1050fe29145c644b6947/288b3/S21_Zarina_Kassir_f38cd9fd22.webp"
     };
 
+    // Rendus officiels détourés (fond transparent) : image principale de chaque page personnage
+    // deadbydaylight.com/game/characters/<slug> (champ characterRender). [chemin, largeur, hauteur, boîte utile x0,y0,x1,y1]
+    // La boîte utile (pixels non transparents) sert à recadrer : certaines images font 3840 px de large avec le perso au milieu.
+    const OFFICIAL_RENDERS = {
+      "The Animatronic": ["5834e921a7ce2c9eb75c618bedc7131f/494af/DBD_KETCHUP_WEBPAGE_Asset_CHARACTER_ONLY_SPRINGTRAP_99e8fac4d1.webp", 1431, 1333, [0, 0.021, 1, 0.995]],
+      "The Artist": ["1375bac7853d2b422c9d402512b33c37/9c049/DBD_Killer_Artist_only_bbf9b6d6c0.webp", 2186, 1224, [0.015, 0.018, 0.98, 0.996]],
+      "The Blight": ["9ac591966078a53d892bdd96ddc61e80/64f54/DBD_Killer_Blight_only_2aee8a6af9.webp", 1330, 1140, [0.01, 0, 1, 0.997]],
+      "The Cannibal": ["1b68cdf1dd6c262332c572c0648d9e55/25476/DBD_Killer_Cannibal_Leatherface_only_a4f6f2ed64.webp", 2001, 1259, [0.095, 0, 0.777, 1]],
+      "The Clown": ["b6629de77d94f595b115f99f031a421e/8d0aa/DBD_Killer_Clown_only_266fa0018c.webp", 1492, 1185, [0, 0.013, 0.993, 1]],
+      "The Deathslinger": ["19d0fe628ace98ffe58686d956af6397/52d66/DBD_Killer_Deathslinger_only_ffbf514957.webp", 1246, 1152, [0.005, 0, 0.993, 1]],
+      "The Demogorgon": ["c42f4f5e440caf1d000a5e829db8d234/6b80a/CM_1639_DBD_Website_Ch13_Character_Page_Demogordon_ONLY_4c396614fc.webp", 2277, 1215, [0, 0, 1, 0.92]],
+      "The Doctor": ["5a1d801090435633f93d3449ac0a6471/5bbf2/DBD_Killer_Doctor_only_dbafb9a311.webp", 1460, 1206, [0.063, 0.061, 1, 1]],
+      "The Dracula": ["f1a04bf8578d04e99f80941bb5703836/40a45/DBD_ECLAIR_WEBPAGE_Character_Page_Killer_DRACULA_ONLY_0e06f099cb.webp", 1464, 1149, [0.005, 0, 1, 1]],
+      "The Dredge": ["57a2ab46664c85b21eb33df3805bf8c3/333f3/DBD_Killer_Dredge_only_c28a27b6df.webp", 1321, 1279, [0, 0.052, 0.98, 1]],
+      "The Executioner": ["1538c76190c8016b52dc33e1505b9677/32e6d/DBD_Killer_Executioner_only_5bb54b863d.webp", 1529, 1315, [0, 0.003, 1, 1]],
+      "The First": ["46fd87ede14695260195ddbc2691f431/5bd17/DBD_POUTINE_WEBPAGE_Character_Page_THEFIRST_ONLY_58ed00b1f5.webp", 1403, 1139, [0, 0, 1, 0.994]],
+      "The Ghost Face": ["57467dbd8c49b9983ba369ba74c25652/7b8f8/DBD_Killer_Ghostface_only_1702579267.webp", 2501, 1137, [0, 0, 0.917, 1]],
+      "The Ghoul": ["9df1bc372b5ac7892b0b61d114720944/ccb0c/DBD_GELATO_WEBPAGE_Character_Page_KILLER_CHARACTER_ONLY_425ce91cd7.webp", 2184, 1344, [0, 0, 1, 1]],
+      "The Hag": ["eb104dc89d97177666f957ba9c60675b/c187b/DBD_Killer_Hag_only_d49168367b.webp", 1106, 1149, [0.068, 0, 1, 1]],
+      "The Hillbilly": ["b2296c4b7485cabc0b79cc205fc14b13/60045/DBD_Killer_Hillbilly_only_e3d5fe3977.webp", 1226, 1344, [0, 0.007, 1, 0.998]],
+      "The Houndmaster": ["e4616484af0706362e35f613c864973d/504aa/DBD_GELATO_WEBPAGE_Character_Page_KILLER_ONLY_9b9cd1c91f.webp", 1182, 1422, [0, 0.025, 1, 0.968]],
+      "The Huntress": ["f00176036126f7f53d2944c863882ab9/e3912/DBD_Killer_Huntress_only_7510a188be.webp", 990, 1203, [0.006, 0, 0.982, 1]],
+      "The Judgment": ["31dfb99c3863c874547592463c4785b7/0aada/DBD_UDON_CHAPTER_STAND_ALONE_RENDERS_WEB_ASSETS_THE_JUDGMENT_CHARACTER_ONLY_af1b049c5a.webp", 3840, 1344, [0.15, 0, 0.85, 0.993]],
+      "The Knight": ["31c5ecfd7979d01016dafb3031176deb/cac3b/DBD_Killer_The_Knight_only_ddaf0f74ff.webp", 1061, 1338, [0.028, 0.025, 0.987, 0.998]],
+      "The Krasue": ["66c166b08c4b63eb1c25c4078ac58566/82cf4/DBD_MAPLE_CH_WEB_CHARACTERPAGE_KILLER_Krasue_01_2a1bf40066.webp", 1383, 1206, [0.165, 0, 0.835, 0.946]],
+      "The Legion": ["bc74d8d8211446710efd92be4a9fca00/84c23/DBD_Killer_Legion_only_0868f7f5e9.webp", 969, 1161, [0.018, 0, 0.991, 1]],
+      "The Lich": ["c69220d5d81bdf443501bfb07418035e/618b4/DBD_Website_Ch32_Character_Page_Killer_Vecna_ONLY_7e9136c8c7.webp", 1931, 1213, [0, 0, 1, 0.984]],
+      "The Mastermind": ["840fe6a15ff6ac71baea9db50c32e990/ef384/DBD_Killer_Albert_Uroboros_only_77cebee344.webp", 1565, 1184, [0, 0.003, 1, 1]],
+      "The Nemesis": ["40f14945a0bb25c8ade4b655067e2b7b/0d27d/DBD_Killer_Nemesis_only_1f21d6c597.webp", 1630, 1344, [0, 0.024, 1, 1]],
+      "The Nightmare": ["d89551facdb494b7bf07bf152bdeb510/03c7d/DBD_Killer_Nighmare_only_23c0774f8a.webp", 1051, 1146, [0.005, 0, 0.992, 1]],
+      "The Nurse": ["b327d72cd084f3f3f0d3ba02e2d369b4/61ef0/DBD_Killer_Nurse_only_fead4a1990.webp", 1080, 1157, [0.013, 0.013, 0.992, 1]],
+      "The Oni": ["eb970e766a7c9afbf0de6446f192a9d5/7e76c/DBD_Killer_Oni_only_0229974851.webp", 1421, 1190, [0, 0.003, 1, 0.997]],
+      "The Onryo": ["2738fa84a2543b75bf57737f50eea39d/de856/DBD_Killer_Sadako_only_d334828435.webp", 803, 1105, [0, 0, 1, 0.998]],
+      "The Pig": ["5368608f638bb795cebec319c929e767/12c29/DBD_Killer_Pig_Amanda_only_5e01155e0f.webp", 1020, 1167, [0, 0, 0.994, 0.998]],
+      "The Plague": ["2c332894590eb9a0dbf89e3c2c6d8400/222ac/DBD_Killer_Plague_only_418a9c3f53.webp", 1141, 1167, [0, 0, 1, 1]],
+      "The Singularity": ["ca427decdaf86c120784d8eb10be2bc6/173e8/CM_1432_DBD_Website_Ch28_Character_Page_Killer_Singularity_ONLY_199b669864.webp", 1115, 1158, [0, 0, 1, 0.975]],
+      "The Skull Merchant": ["c364f528d9ee002b283a453ef0963649/06b08/DBD_Killer_The_Skull_Merchant_only_cbca2c0957.webp", 1507, 1140, [0, 0, 0.99, 0.997]],
+      "The Slasher": ["b88b3476b9c2ad477d484ba2078468b7/0aada/DBD_SUSHI_CHAPTER_Character_Page_Jason_CHARACTER_77eb1fa23f.webp", 3840, 1344, [0.3, 0.007, 0.67, 0.993]],
+      "The Spirit": ["0b2f9f0e0198dce197e013af0e0522ce/6a87c/DBD_Killer_Spirit_only_ca6f40fdfa.webp", 1530, 1305, [0.005, 0, 0.97, 1]],
+      "The Terrifier": ["0e29ab51d6cf056877c83373679d9dc7/0aada/DBD_WAFFLE_CH_CHARACTER_PAGE_K45_2_Dynamic_Pose_Character_VF_9e94c5300d.webp", 3840, 1344, [0.24, 0.021, 0.825, 0.993]],
+      "The Trapper": ["0a16e1db54f6c959580370679235eefb/7f738/DBD_Killer_Trapper_only_335b9655b2.webp", 1366, 1143, [0.015, 0.009, 0.993, 1]],
+      "The Trickster": ["e18a0bd6ac96324b1d2602da1bcbab03/714c6/DBD_Killer_Trickster_only_d4def7ebe7.webp", 1438, 1161, [0, 0.003, 0.993, 0.997]],
+      "The Twins": ["649cc9013a47c71d43f688f439ec5173/be6cc/DBD_Killer_Twins_only_525459f74d.webp", 1008, 1157, [0.003, 0, 0.994, 1]],
+      "The Unknown": ["4d498c3ffb28512cb44bc36164259541/4d32b/DBD_Website_Ch31_Character_Page_Killer_The_Unknown_e603fc0678.webp", 1007, 1146, [0.023, 0.005, 0.997, 1]],
+      "The Wraith": ["8dd6b13f4343ca2e6b072f91b0f30308/04af3/DBD_Killer_Wraith_only_23c19dc579.webp", 1208, 1156, [0, 0, 1, 1]],
+      "The Xenomorph": ["f2a90cd827af5aa5e36279ab007253ce/9f503/CM_1549_DBD_Character_Render_Killer_Xenomorph_45dfe1e09a.webp", 1321, 1389, [0, 0.01, 1, 0.965]],
+      "Ace Visconti": ["b8d8bc40047189d8410df495e6691270/0005a/DBD_Survivor_Ace_only_f4ed90f604.webp", 977, 1140, [0.009, 0, 0.997, 1]],
+      "Ada Wong": ["c50f82b1434e9e777754d09e467ec0cf/82f4a/DBD_Survivor_Ada_Wong_only_5a1367612e.webp", 795, 1207, [0.023, 0.007, 1, 1]],
+      "Adam Francis": ["d573cb5d078562279defa864f92865dc/8ada0/DBD_Survivor_Adam_only_b71e1ed1d8.webp", 1013, 1137, [0, 0.02, 0.997, 1]],
+      "Alan Wake": ["4e16e064f9f2888a3ef27202bc256e43/aa26e/DBD_Chap30_5_Zodiac_Character_Renders_Survivor_3b678c2a9a.webp", 981, 1147, [0.096, 0, 0.997, 0.998]],
+      "Ashley J Williams": ["f864b1820f2137a46144a3c46c533011/0fb44/DBD_Survivor_Ash_only_03e2a515fa.webp", 1215, 1148, [0.013, 0.021, 1, 1]],
+      "Aurora Stardotter": ["ac13b9b590f6f406796835634e60fee8/0aada/DBD_UDON_CHAPTER_STAND_ALONE_RENDERS_WEB_ASSETS_AURORA_CHARACTER_ONLY_2163848678.webp", 3840, 1344, [0.19, 0.064, 0.833, 0.993]],
+      "Cheryl Mason": ["2efda55012428f36ea64fd987d446cfe/a3edc/DBD_Survivor_Cheryl_only_2b098e322c.webp", 885, 1151, [0.01, 0, 1, 1]],
+      "Claudette Morel": ["74aa57bab4337e239da486e69269b970/b66d6/DBD_Survivor_Claudette_only_92c9dc3504.webp", 871, 1176, [0.01, 0.01, 1, 1]],
+      "David King": ["37b607f85bcac74e5b7dd0ee159b4643/4421b/DBD_Survivor_David_King_only_92578775b6.webp", 1208, 1151, [0.015, 0.008, 0.99, 1]],
+      "Detective David Tapp": ["1cd51fbdf2a23db9a1f73720e49662d4/1b615/DBD_Survivor_David_Tapp_only_372da5fad1.webp", 1142, 1135, [0.003, 0, 0.99, 1]],
+      "Dustin Henderson": ["7c0009ce5812866c62919b5f7a15dfb0/3b120/DBD_WEBPAGE_Character_Page_DUSTIN_CHARACTER_ONLY_1b12c7a603.webp", 944, 1137, [0.015, 0, 0.991, 1]],
+      "Dwight Fairfield": ["9f01cac776fec1553e2b15d8a775c0ed/59ae3/DBD_Survivor_Dwight_only_2dc92d6416.webp", 1113, 1190, [0.027, 0, 0.984, 1]],
+      "Eleven": ["2a03b828a4986c03a59f3d3749604ee8/8834d/DBD_POUTINE_WEBPAGE_Character_Page_ELEVEN_VF_2_Character_Only_e8f307c7a5.webp", 1058, 1218, [0.012, 0, 1, 0.995]],
+      "Ellen Ripley": ["5abb04054e04b4b184a98ced0a4f25fc/83653/CM_1549_DBD_Character_Render_Survivor_Ellen_18e40d4323.webp", 670, 1142, [0, 0, 1, 0.995]],
+      "Elodie Rakoto": ["d24ddf5d55c8ee3bb7d5da18c155bc63/d3b07/DBD_Survivor_Elodie_only_61b051f9db.webp", 934, 1167, [0, 0.005, 1, 1]],
+      "Felix Richter": ["e4f7bbde54b1571c7d3e4122f0de8d7e/315f4/DBD_Survivor_Felix_only_a3f9dddd83.webp", 1202, 1144, [0, 0.005, 0.995, 1]],
+      "Feng Min": ["64f24a9f3705db694aa68a2bd28d10d9/ad4ca/DBD_Survivor_Feng_Ming_only_a988940ff0.webp", 852, 1151, [0, 0.01, 1, 0.998]],
+      "Gabriel Soma": ["d7941b67057e857981d0ebd9b55dde5a/c0840/CM_1285_DBD_Website_Ch27_Character_Page_Survivor_Gabriel_ONLY_1d66e2e05e.webp", 816, 1158, [0, 0, 0.993, 0.995]],
+      "Haddie Kaur": ["4db50dcec74a704f235259d8847f47e2/5fed0/DBD_Survivor_Haddie_only_c03e10dcd0.webp", 822, 1170, [0, 0, 0.993, 0.998]],
+      "Jake Park": ["f48c2c6f50fe1d5a3a538668681d64ed/e86eb/DBD_Survivor_Jake_only_d11a2df75e.webp", 1072, 1149, [0.016, 0, 0.997, 1]],
+      "Jane Romero": ["363228a4ebced2a793845352cb86ac67/1852c/DBD_Survivor_Jane_only_4629ed580e.webp", 1222, 1126, [0.015, 0, 0.985, 1]],
+      "Jeff Johansen": ["fc98f794f4bc8fb3d3bf9739efa2cf48/12122/DBD_Survivor_Jeff_only_4c4caad581.webp", 1122, 1135, [0.015, 0, 0.995, 1]],
+      "Jill Valentine": ["11142a038069d83025fdb2d1215ce96a/a5a4c/DBD_Survivor_Jill_only_6add07fd37.webp", 876, 1130, [0.01, 0, 0.99, 1]],
+      "Jonah Vasquez": ["a187b5b028cb0a23a7e6228dcbc68e29/944ed/DBD_Survivor_Jonah_only_214fe0fc2f.webp", 1065, 1162, [0, 0.003, 1, 1]],
+      "Kate Denson": ["c19ceb6f87fdc19072ec9afb471bffde/43423/DBD_Survivor_Kate_only_a94e775efb.webp", 801, 1178, [0.026, 0.015, 0.993, 0.998]],
+      "Kwon Tae-young": ["96719ebd96e3aba1b28f56c20f62596f/0aada/DBD_QUICHE_WEBPAGE_Character_Page_Survivor_S52_KWON_TAE_YOUNG_ONLY_f75d6c835b.webp", 3840, 1344, [0.378, 0.143, 0.6, 0.986]],
+      "Lara Croft": ["14ec5edaf1680a41f9db353056227255/44bb7/WEB_DBD_DONUTS_Survivor_Lara_only_c83551f39a.webp", 818, 1135, [0.01, 0, 0.997, 0.995]],
+      "Leon S Kennedy": ["9756c3a8ceed79cf76cbe28f96fc039f/4a362/DBD_Survivor_Leon_only_83e8e83493.webp", 1073, 1151, [0, 0, 0.995, 1]],
+      "Meg Thomas": ["0fe15a5913b4d237f4e4f813e492cbba/fa99b/DBD_Survivor_Meg_only_5019ce4dbb.webp", 793, 1166, [0.004, 0.005, 0.989, 0.998]],
+      "Michonne Grimes": ["3049fe32c32188db2d9de7d3b8982886/58672/Db_D_LASAGNA_CH_Character_Art_Survivor_S48_WEB_3840_X1344_V_Fb_Character_only_98ff606a16.webp", 930, 1160, [0.009, 0, 0.997, 1]],
+      "Mikaela Reid": ["38b6b06bcd8f4629c7ed3784f8872cfd/2f542/DBD_Survivor_Mikaela_only_3e3b90279b.webp", 1365, 1154, [0, 0, 1, 1]],
+      "Nancy Wheeler": ["4c128ebcae087481f9a55f2ad8f4b5e2/71c80/CM_1639_DBD_Website_Ch13_Character_Page_Nancy_ONLY_8f259fd20e.webp", 586, 1216, [0.01, 0, 1, 0.935]],
+      "Nea Karlsson": ["1e954a7b4549ed626cac2f60ca2f1028/2df8f/DBD_Survivor_Nea_only_8dab36e01b.webp", 834, 1151, [0.003, 0, 0.993, 1]],
+      "Nicolas Cage": ["207bcdca864bfebdd18949e565e13867/fadb4/CM_1489_DBD_Website_Ch28_5_Character_Page_Survivor_Nick_Cage_ONLY_f3160126ef.webp", 1098, 1182, [0.003, 0.005, 0.995, 1]],
+      "Orela Rose": ["8ce4cbd317783b8ebd81234aebcafd81/99938/DBD_JERKY_WEBPAGE_Asset_ORELA_ONLY_616f18c1f7.webp", 679, 1123, [0, 0, 0.988, 0.995]],
+      "Quentin Smith": ["0b2382adae76d6b79a394fdd0dce7404/0f2df/DBD_Survivor_Quentin_only_1ec65c154a.webp", 995, 1173, [0, 0, 0.991, 1]],
+      "Rebecca Chambers": ["44a306f9dd69bba3c8dd77b5298070b9/4e40a/DBD_Survivor_Rebeca_only_b6a6753e9b.webp", 1194, 1189, [0.003, 0.008, 1, 1]],
+      "Renato Lyra": ["2d0ab948e475fc1fb44858a560bd9966/33492/DBD_Survivor_Renato_only_cd4eb78666.webp", 794, 1158, [0, 0, 1, 0.998]],
+      "Rick Grimes": ["249e148bb87d0ddb393b2815caa2c4ab/d5ea7/Db_D_LASAGNA_CH_Character_Art_Survivor_S47_WEB_3840_X1344_VF_2_Character_only_d19bdfa143.webp", 1567, 1164, [0.003, 0.007, 1, 1]],
+      "Sable Ward": ["18f59ffadbe3fa28c1d170a4960ea260/dbd1f/DBD_Website_Ch31_Character_Page_Survivor_Sable_084678d1f0.webp", 667, 1128, [0, 0, 1, 0.995]],
+      "Shane Wiigwaas": ["75b7ea1e8d307168aefe5e60d37875c6/0aada/DBD_SUSHI_SURVIVOR_Character_Page_Char_FINAL_7a1a1fa622.webp", 3840, 1344, [0.372, 0.057, 0.655, 0.993]],
+      "Sienna Shaw": ["c33e9ee6853088ea991eca266635f193/0aada/DBD_WAFFLE_CH_CHARACTER_PAGE_S55_Character_VF_2_5028286ee0.webp", 3840, 1344, [0.378, 0, 0.632, 0.986]],
+      "Steve Harrington": ["6b9c65a52cef3e1f7ea7ad9e68870f02/f5268/CM_1639_DBD_Website_Ch13_Character_Page_Steve_ONLY_f87506bf77.webp", 883, 1214, [0, 0, 1, 0.945]],
+      "Taurie Cain": ["43af283de546c69272ca3ce0a0b4e762/d618d/DBD_GELATO_WEBPAGE_Character_Page_SURVIVOR_ONLY_923529776d.webp", 772, 1088, [0.028, 0, 1, 0.995]],
+      "Thalita Lyra": ["6cdb99c07fcc2f22b3333bea19e48530/ea2f7/DBD_Survivor_Thalita_only_5d556e7020.webp", 891, 1145, [0, 0, 1, 0.998]],
+      "Trevor Belmont": ["1b26554ebecb0d0c4ecc9e43eca418b2/8634a/DBD_ECLAIR_WEBPAGE_Character_Page_Survivor_Trevor_ONLY_5c3deb1b56.webp", 1140, 1149, [0, 0, 1, 1]],
+      "Vee Boonyasak": ["69acdd3cb30f83ee0a48bd0a15a0e732/88c81/DBD_MAPLE_CH_WEB_CHARACTERPAGE_SURVIVOR_Vee_098b4a177e.webp", 1163, 1203, [0.018, 0, 1, 0.932]],
+      "Vittorio Toscano": ["8cd8121c9f773a21c7f17ae85d5d7d23/aff4d/DBD_Survivor_Vittorio_only_4848b4923b.webp", 1063, 1158, [0.014, 0.007, 0.995, 1]],
+      "William Bill Overbeck": ["25a713e5f0cb97ae95598346607788de/c3d2b/DBD_Survivor_William_Bill_only_b845ef6c74.webp", 1221, 1128, [0.005, 0, 0.995, 1]],
+      "Yoichi Asakawa": ["e83583da80436b24b6ce4f497f56e31e/a6472/DBD_Survivor_Yoichi_only_67e6855e29.webp", 1176, 1164, [0, 0.01, 0.995, 1]],
+      "Yui Kimura": ["915a04bc5882f32ab2e6e74f99568f85/1c3db/DBD_Survivor_Yui_Kamura_only_fcfa8c6786.webp", 861, 1148, [0.01, 0, 0.993, 0.998]],
+      "Yun Jin Lee": ["b38895e1b5c2b0807af564b00908b1ff/99ebe/DBD_Survivor_Yun_Jin_only_ad2b67d501.webp", 1067, 1152, [0.003, 0, 0.989, 1]],
+      "Zarina Kassir": ["647ba234e9c9806c0783453bb0373247/5b0f6/DBD_Survivor_Zarina_only_404279f793.webp", 967, 1161, [0, 0, 0.994, 1]]
+    };
+
     // Portraits absents du dossier local : chargés depuis le wiki officiel DBD
     const WIKI = 'https://deadbydaylight.wiki.gg/images/';
     const REMOTE_PORTRAITS = {
@@ -296,16 +405,36 @@
         ? WIKI + REMOTE_PORTRAITS[picked]
         : (isKiller ? `randomchar/img/kill/${file}.png` : `randomchar/img/surv/${file}.png`);
 
-      // Portrait officiel en priorité ; s'il ne charge pas (site bloqué, image déplacée…), l'ancienne image
-      const officialPath = OFFICIAL_PORTRAITS[picked] ? OFFICIAL + OFFICIAL_PORTRAITS[picked] : null;
-      const show = p => { portrait.style.backgroundImage = `url('${p}')`; };
-      if (officialPath) {
+      // Ordre : rendu officiel détouré -> portrait carré officiel -> ancienne image (wiki / locale).
+      // Chaque étape a 4 s pour charger, sinon on passe à la suivante (site bloqué, image déplacée…).
+      const show = p => { portrait.classList.remove('render'); portrait.style.cssText = ''; portrait.style.backgroundImage = `url('${p}')`; };
+      const showRender = (p, W, H, bb) => {
+        const BW = 640, BH = 600;                       // cadre max du rendu
+        const cw = W * (bb[2] - bb[0]), ch = H * (bb[3] - bb[1]);
+        const s = Math.min(BW / cw, BH / ch);
+        const w = Math.round(cw * s), h = Math.round(ch * s);
+        portrait.classList.add('render');
+        portrait.style.width = w + 'px';
+        portrait.style.height = h + 'px';
+        portrait.style.backgroundImage = `url('${p}')`;
+        portrait.style.backgroundSize = `${Math.round(W * s)}px ${Math.round(H * s)}px`;
+        portrait.style.backgroundPosition = `${-Math.round(bb[0] * W * s)}px ${-Math.round(bb[1] * H * s)}px`;
+      };
+      const tryLoad = (url, ok, fail) => {
+        let done = false;
         const img = new Image();
-        img.onload = () => show(officialPath);
-        img.onerror = () => show(oldPath);
-        img.src = officialPath;
-        setTimeout(() => { if (!img.complete || !img.naturalWidth) show(oldPath); }, 4000);
-      } else show(oldPath);
+        img.onload = () => { if (!done) { done = true; ok(); } };
+        img.onerror = () => { if (!done) { done = true; fail(); } };
+        setTimeout(() => { if (!done) { done = true; fail(); } }, 4000);
+        img.src = url;
+      };
+      const squareStep = () => {
+        const sq = OFFICIAL_PORTRAITS[picked] ? OFFICIAL + OFFICIAL_PORTRAITS[picked] : null;
+        if (sq) tryLoad(sq, () => show(sq), () => show(oldPath)); else show(oldPath);
+      };
+      const r = OFFICIAL_RENDERS[picked];
+      if (r) tryLoad(OFFICIAL + r[0], () => showRender(OFFICIAL + r[0], r[1], r[2], r[3]), squareStep);
+      else squareStep();
       name.textContent = picked;
     }
 
